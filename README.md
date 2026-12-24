@@ -57,3 +57,9 @@ The downward promise requires every named check once and three complete observat
 A bijection on required test IDs rejects missing and duplicated work. Distinct tickets and exact scenario coverage reject replay. Swapping the source and advice together keeps each bundle internally valid while breaking its enclosing ticket. Reordering intact observations remains valid. Recomputing a digest after changing a recipient, action, revision, verification, join or hit must still fail. These checks exercise the battery’s own observer. They do not assert that a production host detects every such fault.
 
 **Limits.** This is a standalone qualification command. It does not modify Chiron's release policy, dispatch real models, grant rewards or run the entire Horus regression suite. F09 demonstrates a bounded reader and F13 checks finite DAGs. Live host dependency completeness, external liveness, trusted production witnesses and independent approval remain open.
+
+## Mandatory Horus release adapter
+
+Horus pins a copy of `release.py`. Each delivery attempt runs the frozen 47 checks in a fresh temporary directory and verifies the report against the exact inventory and independent receipt judge. The fixture revision predates this gate so fixture delivery cannot recursively launch another battery. Horus separately reconstructs the live candidate and all retained TestGen obligations before and after the run.
+
+Set `FALSE_BATTERY_HOME` to an absolute path to this checkout after running `python3 battery.py` once for offline releases. A configured but invalid directory blocks release. Without it, the adapter fetches the pinned runner and its sources. Prior reports are ignored. The host must protect the checkout, reference store, session and final delivery from concurrent edits. The receipt covers declared inputs only.
