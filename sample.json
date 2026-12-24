@@ -1,0 +1,268 @@
+[
+  {
+    "phase": "review",
+    "operator": "ada.checkpoint",
+    "actor": "lovelace",
+    "advice": {
+      "reference": {
+        "address": "parallax",
+        "sha256": "8f1d824feefe250cd7e163901262167c7e45ab70780d98ab5e23a60536b6ee8f"
+      },
+      "trajectory": "FLOW",
+      "verdict": "FAIL"
+    },
+    "source": {
+      "evidence": {
+        "history": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        "plan": {
+          "root": {
+            "alternatives": [
+              "big",
+              "small"
+            ],
+            "bounds": {
+              "big": [
+                40,
+                40
+              ],
+              "small": [
+                70,
+                70
+              ]
+            },
+            "children": [],
+            "floor": 800,
+            "model": true,
+            "probability": [
+              900,
+              900
+            ],
+            "recipient": "reader",
+            "selected": "big",
+            "tolerance": 0
+          }
+        },
+        "receipts": [
+          {
+            "action": "big",
+            "children": [],
+            "hit": true,
+            "join": true,
+            "node": "root",
+            "recipient": "reader",
+            "revision": "v1",
+            "verified": true
+          }
+        ],
+        "revision": "v1",
+        "root": "root",
+        "ticket": "587deaae3ad64fd69a38ad3165c88f6a"
+      },
+      "result": {
+        "trace": {
+          "root": {
+            "children": {},
+            "hit": "PASS",
+            "join": "PASS",
+            "model": "PASS",
+            "receipt": "PASS",
+            "regret": "FAIL",
+            "reliability": "PASS",
+            "verdict": "FAIL"
+          }
+        },
+        "trajectory": "FLOW",
+        "verdict": "FAIL"
+      },
+      "revision": "v1",
+      "ticket": "587deaae3ad64fd69a38ad3165c88f6a"
+    },
+    "ticket": "587deaae3ad64fd69a38ad3165c88f6a",
+    "revision": "v1"
+  },
+  {
+    "phase": "review",
+    "operator": "ada.checkpoint",
+    "actor": "lovelace",
+    "advice": {
+      "reference": {
+        "address": "parallax",
+        "sha256": "dd75f8bc7a410c838c99872ab3e8e5c199123dee12f289ab57ebbf2f492eb0ba"
+      },
+      "trajectory": "FLOW",
+      "verdict": "PASS"
+    },
+    "source": {
+      "evidence": {
+        "history": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        "plan": {
+          "root": {
+            "alternatives": [
+              "big",
+              "small"
+            ],
+            "bounds": {
+              "big": [
+                70,
+                70
+              ],
+              "small": [
+                70,
+                70
+              ]
+            },
+            "children": [],
+            "floor": 800,
+            "model": true,
+            "probability": [
+              900,
+              900
+            ],
+            "recipient": "reader",
+            "selected": "big",
+            "tolerance": 0
+          }
+        },
+        "receipts": [
+          {
+            "action": "big",
+            "children": [],
+            "hit": true,
+            "join": true,
+            "node": "root",
+            "recipient": "reader",
+            "revision": "v1",
+            "verified": true
+          }
+        ],
+        "revision": "v1",
+        "root": "root",
+        "ticket": "1774a4f1721a4a99965d4ee5834053d7"
+      },
+      "result": {
+        "trace": {
+          "root": {
+            "children": {},
+            "hit": "PASS",
+            "join": "PASS",
+            "model": "PASS",
+            "receipt": "PASS",
+            "regret": "PASS",
+            "reliability": "PASS",
+            "verdict": "PASS"
+          }
+        },
+        "trajectory": "FLOW",
+        "verdict": "PASS"
+      },
+      "revision": "v1",
+      "ticket": "1774a4f1721a4a99965d4ee5834053d7"
+    },
+    "ticket": "1774a4f1721a4a99965d4ee5834053d7",
+    "revision": "v1"
+  },
+  {
+    "phase": "review",
+    "operator": "ada.checkpoint",
+    "actor": "lovelace",
+    "advice": {
+      "reference": {
+        "address": "parallax",
+        "sha256": "1d6d6b0e3a8530d7f50497759065ba971c716c568ee4756e07f1babb060f4a9c"
+      },
+      "trajectory": "OBSERVE",
+      "verdict": "HOLD"
+    },
+    "source": {
+      "evidence": {
+        "history": [
+          [
+            true,
+            true,
+            true
+          ],
+          [
+            true,
+            true,
+            true
+          ]
+        ],
+        "plan": {
+          "root": {
+            "alternatives": [
+              "big",
+              "small"
+            ],
+            "bounds": {
+              "big": [
+                40,
+                40
+              ],
+              "small": [
+                70,
+                70
+              ]
+            },
+            "children": [],
+            "floor": 800,
+            "model": true,
+            "probability": [
+              900,
+              900
+            ],
+            "recipient": "reader",
+            "selected": "big",
+            "tolerance": 0
+          }
+        },
+        "receipts": [
+          {
+            "action": "big",
+            "children": [],
+            "hit": true,
+            "join": true,
+            "node": "root",
+            "recipient": "reader",
+            "revision": "v1",
+            "verified": true
+          }
+        ],
+        "revision": "old",
+        "root": "root",
+        "ticket": "14f812b086e14207898f928d1fb840fe"
+      },
+      "result": {
+        "reason": "stale evidence",
+        "trace": {},
+        "trajectory": "OBSERVE",
+        "verdict": "HOLD"
+      },
+      "revision": "v1",
+      "ticket": "14f812b086e14207898f928d1fb840fe"
+    },
+    "ticket": "14f812b086e14207898f928d1fb840fe",
+    "revision": "v1"
+  }
+]

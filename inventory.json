@@ -1,0 +1,106 @@
+{
+  "pins": {
+    "chiron": "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+    "horus": "44a1a07c7c6c7803c7aec8e90b8419bd6f304caf",
+    "lovelace": "1196d82a4ea38eb61076860b92c596cc71c6a500",
+    "panoptic": "f3efd0a8451942bfbf2364a6ca35b9fbdc158d17"
+  },
+  "required": [
+    "test_doctrine.Doctrine.test_every_operator_resolves_its_files",
+    "test_doctrine.Doctrine.test_a_missing_or_altered_file_stops_the_start",
+    "test_legis_binding.Installed.test_testgen_dependencies_are_verified",
+    "test_legis_binding.Installed.test_parallax_pin",
+    "test_legis_binding.Installed.test_changed_compiler",
+    "test_legis_binding.Installed.test_missing_binding",
+    "test_legis_binding.Installed.test_consumption",
+    "test_legis_binding.Installed.test_mirror",
+    "test_loop.Test.test_assay",
+    "test_loop.Test.test_delivery",
+    "test_loop.Test.test_removal",
+    "test_loop.Test.test_interleaving",
+    "test_loop.Test.test_preserve",
+    "test_panoptic.Logic.test_controller",
+    "test_panoptic.Logic.test_all_transitions",
+    "test_panoptic.Logic.test_invalid",
+    "test_panoptic.Tunnel.test_overlap",
+    "test_panoptic.Tunnel.test_remote_veto",
+    "test_panoptic.Tunnel.test_missing",
+    "test_panoptic.Tunnel.test_conflicts",
+    "test_panoptic_host.Integration.test_dispatch",
+    "test_panoptic_host.Integration.test_unbound",
+    "test_panoptic_host.Integration.test_ack_missing",
+    "test_panoptic_host.Integration.test_veto",
+    "test_panoptic_host.Integration.test_stale",
+    "test_panoptic_host.Integration.test_invalidated",
+    "test_panoptic_host.Integration.test_receipts",
+    "test_parallax.Oracle.test_order_shared_and_no_mutation",
+    "test_parallax.Oracle.test_same_win_different_regret",
+    "test_parallax.Oracle.test_product",
+    "test_parallax.Oracle.test_replay_and_omission",
+    "test_parallax.Oracle.test_binding",
+    "test_parallax.Oracle.test_invalidation",
+    "test_parallax.Oracle.test_cycle",
+    "test_parallax.Oracle.test_bounds",
+    "test_parallax.Oracle.test_trajectory",
+    "test_parallax.Oracle.test_checkpoint",
+    "test_transport.Transport.test_parallax_reaches_ada_and_delivery",
+    "test_transport.Transport.test_run_completes_with_records_stored_and_steps_in_parallel",
+    "test_transport.Transport.test_a_host_that_takes_one_request_at_a_time_completes",
+    "test_transport.Transport.test_silent_worker_is_caught",
+    "test_transport.Transport.test_extra_tool_is_refused",
+    "test_transport.Transport.test_unreported_tools_are_refused",
+    "challenge.watch",
+    "challenge.bound",
+    "challenge.join",
+    "challenge.mutations"
+  ],
+  "falsifiers": {
+    "F01": [
+      "test_panoptic.Logic.test_controller"
+    ],
+    "F02": [
+      "test_panoptic.Logic.test_all_transitions"
+    ],
+    "F03": [
+      "test_panoptic.Logic.test_all_transitions"
+    ],
+    "F04": [
+      "test_panoptic.Logic.test_all_transitions"
+    ],
+    "F05": [
+      "test_panoptic.Logic.test_all_transitions"
+    ],
+    "F06": [
+      "test_panoptic.Logic.test_all_transitions"
+    ],
+    "F07": [
+      "test_panoptic.Tunnel.test_missing"
+    ],
+    "F08": [
+      "test_panoptic.Tunnel.test_conflicts",
+      "test_panoptic.Tunnel.test_overlap",
+      "test_panoptic_host.Integration.test_ack_missing"
+    ],
+    "F09": [
+      "challenge.watch"
+    ],
+    "F10": [
+      "test_panoptic.Tunnel.test_overlap"
+    ],
+    "F11": [
+      "test_panoptic.Tunnel.test_missing"
+    ],
+    "F12": [
+      "test_panoptic.Tunnel.test_conflicts"
+    ],
+    "F13": [
+      "challenge.bound"
+    ],
+    "F14": [
+      "test_panoptic.Tunnel.test_overlap"
+    ],
+    "F15": [
+      "test_panoptic.Logic.test_controller"
+    ]
+  }
+}
