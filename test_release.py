@@ -31,13 +31,19 @@ class Release(unittest.TestCase):
             with self.assertRaises(OSError):
                 release.run()
 
-    def test_root_needs_both_writers(self):
-        p = dict(inventory=dict(scope='ROOT',cases={'x':1}), tests={'x':['a','b']},
-                 writers={'a':'megistus.testgen','b':'megistus.root_integration_testgen'},
-                 panoptic=dict(ascend=True,scope=['t','r']))
-        release.check_scope('ROOT',p,'t','r')
-        with self.assertRaises(ValueError):
-            release.check_scope('ROOT',p,'t','s')
-        p['writers']['b']='megistus.testgen'
-        with self.assertRaises(ValueError):
-            release.check_scope('ROOT',p,'t','r')
+    def test_each_scope_needs_its_own_writer_for_every_case(self):
+        for scope, writer, other in (
+                ('ROOT', 'megistus.root_integration_testgen', 'megistus.testgen'),
+                ('card:a', 'megistus.testgen', 'megistus.root_integration_testgen')):
+            p = dict(inventory=dict(scope=scope,cases={'x':1,'y':1}), tests={'x':['a'],'y':['b']},
+                     writers={'a':writer,'b':writer}, panoptic=dict(ascend=True,scope=['t','r']))
+            release.check_scope(scope,p,'t','r')
+            for change in (lambda p:p['writers'].update(b=other),
+                           lambda p:p['tests'].update(y=[]) or p['writers'].pop('b'),
+                           lambda p:p['tests'].update(y=['a']),
+                           lambda p:p['panoptic'].update(ascend=False),
+                           lambda p:p['panoptic'].update(scope=['t','s'])):
+                bad = copy.deepcopy(p)
+                change(bad)
+                with self.assertRaises(ValueError):
+                    release.check_scope(scope,bad,'t','r')
