@@ -1,8 +1,8 @@
 {
   "pins": {
-    "chiron": "61baebc82bf738ee0a5960885b77a1b5ff94f277",
-    "horus": "44a1a07c7c6c7803c7aec8e90b8419bd6f304caf",
-    "lovelace": "1196d82a4ea38eb61076860b92c596cc71c6a500",
+    "constellation": "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+    "horus": "91991588eee45180c8ee71a963620be2485dae74",
+    "lovelace": "d4969169c5fc6113706b7add98289396d0b42083",
     "shipped_parallax_sha256": "d8fe8abfec5ff7ff7781c3f64a15a80677dd2d308bcd9b294d44ffcc26115c4f"
   },
   "required": [

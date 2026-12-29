@@ -1,18 +1,61 @@
 [
   {
-    "phase": "review",
-    "operator": "ada.checkpoint",
     "actor": "lovelace",
     "advice": {
+      "causal": "PASS",
       "reference": {
         "address": "parallax",
-        "sha256": "8f1d824feefe250cd7e163901262167c7e45ab70780d98ab5e23a60536b6ee8f"
+        "sha256": "a2331e21ba517b0dc00a858a6b5f9912c9e9b4fa46553b1e7ac9002661355515"
       },
       "trajectory": "FLOW",
       "verdict": "FAIL"
     },
+    "operator": "ada.checkpoint",
+    "phase": "review",
+    "revision": "v1",
     "source": {
       "evidence": {
+        "execution": {
+          "events": [
+            {
+              "action": "send",
+              "epoch": "bd606294b8934ea59f6eb19eb4d3b6c1",
+              "node": "reader",
+              "revision": "v1",
+              "ticket": "root"
+            },
+            "seal",
+            {
+              "action": "start",
+              "epoch": "bd606294b8934ea59f6eb19eb4d3b6c1",
+              "node": "reader",
+              "revision": "v1",
+              "ticket": "root"
+            },
+            {
+              "action": "finish",
+              "epoch": "bd606294b8934ea59f6eb19eb4d3b6c1",
+              "evidence": "read/1",
+              "node": "reader",
+              "passed": true,
+              "revision": "v1",
+              "ticket": "root"
+            },
+            {
+              "action": "ack",
+              "epoch": "bd606294b8934ea59f6eb19eb4d3b6c1",
+              "node": "reader",
+              "revision": "v1",
+              "ticket": "root"
+            }
+          ],
+          "plan": {
+            "root": [
+              null,
+              "reader"
+            ]
+          }
+        },
         "history": [
           [
             true,
@@ -25,6 +68,7 @@
             true
           ]
         ],
+        "operator": "chiron.install",
         "plan": {
           "root": {
             "alternatives": [
@@ -59,6 +103,7 @@
             "children": [],
             "hit": true,
             "join": true,
+            "locator": "read/1",
             "node": "root",
             "recipient": "reader",
             "revision": "v1",
@@ -67,9 +112,11 @@
         ],
         "revision": "v1",
         "root": "root",
-        "ticket": "587deaae3ad64fd69a38ad3165c88f6a"
+        "ticket": "bd606294b8934ea59f6eb19eb4d3b6c1"
       },
+      "execution": null,
       "result": {
+        "causal": "PASS",
         "trace": {
           "root": {
             "children": {},
@@ -86,25 +133,67 @@
         "verdict": "FAIL"
       },
       "revision": "v1",
-      "ticket": "587deaae3ad64fd69a38ad3165c88f6a"
+      "ticket": "bd606294b8934ea59f6eb19eb4d3b6c1"
     },
-    "ticket": "587deaae3ad64fd69a38ad3165c88f6a",
-    "revision": "v1"
+    "ticket": "bd606294b8934ea59f6eb19eb4d3b6c1"
   },
   {
-    "phase": "review",
-    "operator": "ada.checkpoint",
     "actor": "lovelace",
     "advice": {
+      "causal": "PASS",
       "reference": {
         "address": "parallax",
-        "sha256": "dd75f8bc7a410c838c99872ab3e8e5c199123dee12f289ab57ebbf2f492eb0ba"
+        "sha256": "92fcf7e2493e2e61dd51df58f3d91d4e5a15cfe18e28ae1a9de70c40b7657f66"
       },
       "trajectory": "FLOW",
       "verdict": "PASS"
     },
+    "operator": "ada.checkpoint",
+    "phase": "review",
+    "revision": "v1",
     "source": {
       "evidence": {
+        "execution": {
+          "events": [
+            {
+              "action": "send",
+              "epoch": "f265262cb65f4d7a9d916d8edc793f0d",
+              "node": "reader",
+              "revision": "v1",
+              "ticket": "root"
+            },
+            "seal",
+            {
+              "action": "start",
+              "epoch": "f265262cb65f4d7a9d916d8edc793f0d",
+              "node": "reader",
+              "revision": "v1",
+              "ticket": "root"
+            },
+            {
+              "action": "finish",
+              "epoch": "f265262cb65f4d7a9d916d8edc793f0d",
+              "evidence": "read/1",
+              "node": "reader",
+              "passed": true,
+              "revision": "v1",
+              "ticket": "root"
+            },
+            {
+              "action": "ack",
+              "epoch": "f265262cb65f4d7a9d916d8edc793f0d",
+              "node": "reader",
+              "revision": "v1",
+              "ticket": "root"
+            }
+          ],
+          "plan": {
+            "root": [
+              null,
+              "reader"
+            ]
+          }
+        },
         "history": [
           [
             true,
@@ -117,6 +206,7 @@
             true
           ]
         ],
+        "operator": "chiron.install",
         "plan": {
           "root": {
             "alternatives": [
@@ -151,6 +241,7 @@
             "children": [],
             "hit": true,
             "join": true,
+            "locator": "read/1",
             "node": "root",
             "recipient": "reader",
             "revision": "v1",
@@ -159,9 +250,11 @@
         ],
         "revision": "v1",
         "root": "root",
-        "ticket": "1774a4f1721a4a99965d4ee5834053d7"
+        "ticket": "f265262cb65f4d7a9d916d8edc793f0d"
       },
+      "execution": null,
       "result": {
+        "causal": "PASS",
         "trace": {
           "root": {
             "children": {},
@@ -178,25 +271,67 @@
         "verdict": "PASS"
       },
       "revision": "v1",
-      "ticket": "1774a4f1721a4a99965d4ee5834053d7"
+      "ticket": "f265262cb65f4d7a9d916d8edc793f0d"
     },
-    "ticket": "1774a4f1721a4a99965d4ee5834053d7",
-    "revision": "v1"
+    "ticket": "f265262cb65f4d7a9d916d8edc793f0d"
   },
   {
-    "phase": "review",
-    "operator": "ada.checkpoint",
     "actor": "lovelace",
     "advice": {
+      "causal": "HOLD",
       "reference": {
         "address": "parallax",
-        "sha256": "1d6d6b0e3a8530d7f50497759065ba971c716c568ee4756e07f1babb060f4a9c"
+        "sha256": "0151a453258632383917d91417de2e517783ac963b2d673818cfa4b87f871d73"
       },
       "trajectory": "OBSERVE",
       "verdict": "HOLD"
     },
+    "operator": "ada.checkpoint",
+    "phase": "review",
+    "revision": "v1",
     "source": {
       "evidence": {
+        "execution": {
+          "events": [
+            {
+              "action": "send",
+              "epoch": "33403a2c96fe4afcbc0e1626c22c9390",
+              "node": "reader",
+              "revision": "v1",
+              "ticket": "root"
+            },
+            "seal",
+            {
+              "action": "start",
+              "epoch": "33403a2c96fe4afcbc0e1626c22c9390",
+              "node": "reader",
+              "revision": "v1",
+              "ticket": "root"
+            },
+            {
+              "action": "finish",
+              "epoch": "33403a2c96fe4afcbc0e1626c22c9390",
+              "evidence": "read/1",
+              "node": "reader",
+              "passed": true,
+              "revision": "v1",
+              "ticket": "root"
+            },
+            {
+              "action": "ack",
+              "epoch": "33403a2c96fe4afcbc0e1626c22c9390",
+              "node": "reader",
+              "revision": "v1",
+              "ticket": "root"
+            }
+          ],
+          "plan": {
+            "root": [
+              null,
+              "reader"
+            ]
+          }
+        },
         "history": [
           [
             true,
@@ -209,6 +344,7 @@
             true
           ]
         ],
+        "operator": "chiron.install",
         "plan": {
           "root": {
             "alternatives": [
@@ -243,6 +379,7 @@
             "children": [],
             "hit": true,
             "join": true,
+            "locator": "read/1",
             "node": "root",
             "recipient": "reader",
             "revision": "v1",
@@ -251,18 +388,19 @@
         ],
         "revision": "old",
         "root": "root",
-        "ticket": "14f812b086e14207898f928d1fb840fe"
+        "ticket": "33403a2c96fe4afcbc0e1626c22c9390"
       },
+      "execution": null,
       "result": {
+        "causal": "HOLD",
         "reason": "stale evidence",
         "trace": {},
         "trajectory": "OBSERVE",
         "verdict": "HOLD"
       },
       "revision": "v1",
-      "ticket": "14f812b086e14207898f928d1fb840fe"
+      "ticket": "33403a2c96fe4afcbc0e1626c22c9390"
     },
-    "ticket": "14f812b086e14207898f928d1fb840fe",
-    "revision": "v1"
+    "ticket": "33403a2c96fe4afcbc0e1626c22c9390"
   }
 ]

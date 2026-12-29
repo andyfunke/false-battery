@@ -35,3 +35,18 @@ class Contract(unittest.TestCase):
             if key=='revision': b[0]['revision']='old'
             if key=='lost': b.pop()
             self.assertFalse(reconcile(b),key)
+
+    def test_one_ticket_cannot_stand_for_two_reviews(self):
+        from pathlib import Path
+        import json
+        from judge import digest
+        r=json.loads(Path('sample.json').read_text())
+        self.assertTrue(reconcile(r))
+        # Three rows whose outcomes stay distinct, with two of them carrying one ticket id throughout.
+        b=deepcopy(r)
+        row=b[1]
+        row['ticket']=row['source']['ticket']=row['source']['evidence']['ticket']=b[0]['ticket']
+        row['advice']['reference']['sha256']=digest(row['source'])
+        self.assertEqual({x['advice']['verdict'] for x in b},{'PASS','FAIL','HOLD'})
+        self.assertEqual(len({x['ticket'] for x in b}),2)
+        self.assertFalse(reconcile(b))

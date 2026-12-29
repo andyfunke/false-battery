@@ -7,7 +7,7 @@ from judge import reconcile, digest, eligible
 out=Path(sys.argv[1])
 base=Path(__file__).resolve().parent/'snapshot'
 patrons=base/'package/references/patrons'
-sys.path[:0]=[str(base),str(base/'shipped'),str(base/'tests'),str(patrons/'horus/scripts'),str(patrons/'lovelace/scripts')]
+sys.path[:0]=[str(base),str(base/'shipped'),str(base/'tests'),str(patrons/'lovelace/scripts'),str(patrons/'horus/scripts'),str(patrons/'archimedes/scripts')]
 os.environ['CHIRON_PACKAGE']=str(base/'package')
 sys.argv=['worker',str(base/'skills/chiron-constellation')]
 import importlib.util
@@ -25,7 +25,7 @@ class Capture(tempfile.TemporaryDirectory):
     def __exit__(self,*args):
         session=Path(self.name)/'session'
         try:
-            state=json.loads((session/'CanaryBox.json').read_bytes())
+            state=json.loads((session/'run.json').read_bytes())
             for row in state['ledger']:
                 if 'parallax' not in row:
                     continue
@@ -92,7 +92,7 @@ class challenge(unittest.TestCase):
         for field in ('source','advice'):
             b[0][field],b[1][field]=b[1][field],b[0][field]
         self.assertFalse(reconcile(b))
-        for name in ('recipient','action','revision','verified','join','hit'):
+        for name in ('recipient','action','revision','verified','join','hit','locator'):
             b=deepcopy(reviews)
             r=next(x for x in b if x['advice']['verdict']=='PASS')
             r['source']['evidence']['receipts'][0][name]=False
@@ -109,7 +109,7 @@ reduction = dict(expanded=len(pairs), selected=sorted(selected),
                  aliases=inventory['falsifiers'])
 rows=[]
 modules=verify(base/'package')
-assert len(modules)==12
+assert len(modules)==16
 for name in ['horus','lovelace']:
     assert modules[name]['commit']==inventory['pins'][name]
 assert Path(parallax.__file__).resolve()==patrons/'lovelace/scripts/parallax.py'

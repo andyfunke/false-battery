@@ -1,111 +1,237 @@
 {
+ "package/references/patrons/archimedes/README.md": [
+  "archimedes",
+  "678a90a7b8774a9c56cc4d1f026b7c4f69f78919",
+  "README.md",
+  "76d9c9eeea0b577b3294e7a58f17a402a132ea0e82bee971a1513e6ce2a50d98"
+ ],
+ "package/references/patrons/archimedes/archimedes.py": [
+  "archimedes",
+  "678a90a7b8774a9c56cc4d1f026b7c4f69f78919",
+  "archimedes.py",
+  "e1dca911ec0060c5183b594e6fb5c4c8713cc263fe545e4bc198ad791a11286f"
+ ],
+ "package/references/patrons/archimedes/crown.py": [
+  "archimedes",
+  "678a90a7b8774a9c56cc4d1f026b7c4f69f78919",
+  "crown.py",
+  "062dfc3c68c25ce2ef4ed378f974c015b03dc20abeba189f9a8c8d8b91052be1"
+ ],
+ "package/references/patrons/archimedes/superlative_testgen.md": [
+  "archimedes",
+  "678a90a7b8774a9c56cc4d1f026b7c4f69f78919",
+  "superlative_testgen.md",
+  "04bd0268e7b41d14c418f11bcac0385f0a2bee61b0c73038ec5c9e1c45c6231d"
+ ],
+ "package/references/patrons/archimedes/test_archimedes.py": [
+  "archimedes",
+  "678a90a7b8774a9c56cc4d1f026b7c4f69f78919",
+  "test_archimedes.py",
+  "385e8c5b53e2d0e50a260bf01eb804ac7b52498c8ccbaea57381750740a5966a"
+ ],
  "package/references/patrons/ariadne/PROCEDURE.md": [
   "ariadne",
-  "6931d30e2ee9bbb0a3a8f1b9b464536b2ce87f4a",
+  "33f81c6756d8c054c4f97d40ffe2bb2d2535eeb0",
   "skills/ariadne/SKILL.md",
-  "5751b44c7b6ba8d51bd374ce0efa727ecc30dcca0e7ec39ca0fa2a6a186263d9"
- ],
- "package/references/patrons/canary/PROCEDURE.md": [
-  "canary",
-  "7a5ff87f51640497187f454780b13442ece34bd4",
-  "skills/canary/SKILL.md",
-  "96a093889a71655c658729a25585c5cb9051b7a974d399c19b1d938c32ca3257"
- ],
- "package/references/patrons/canary/scripts/canary.py": [
-  "canary",
-  "7a5ff87f51640497187f454780b13442ece34bd4",
-  "skills/canary/scripts/canary.py",
-  "bc3f1631d73497f2a56358642ddb6519d63a3aaebb0a6d0596e8b988c017080e"
+  "37c517d250137d476eea8498b84b6f7f2067e84fd220c507b409b022e8f0bc05"
  ],
  "package/references/patrons/chiron-ledgers/PROCEDURE.md": [
   "horus",
-  "1456ee6d4e4a9af1f08a0d3380387058657a897d",
+  "46957049853a02d2de0da3470586bb647037a079",
   "utilities/chiron-ledgers/SKILL.md",
-  "e946db74d80d803a556425db8ebb1353f889abadf0476c10b17de96fd7cbb19a"
+  "db0bdcd77087588a235caf4df4c8a6d6107eb8d38e6592db1c96362ec7843802"
  ],
  "package/references/patrons/chiron-ledgers/references/schema.md": [
   "horus",
-  "1456ee6d4e4a9af1f08a0d3380387058657a897d",
+  "46957049853a02d2de0da3470586bb647037a079",
   "utilities/chiron-ledgers/references/schema.md",
-  "b3f3d6f64d35cff30e0aa3d52948ea8c75ff7efb40255ad58cb38ef1a9a548fd"
+  "8bf539ec57bc19a268d2bdefa7d84d5802dd3fa3dc6a0fb3cec14969d9d16d3e"
  ],
  "package/references/patrons/chiron-ledgers/scripts/chiron_ledgers.py": [
   "horus",
-  "1456ee6d4e4a9af1f08a0d3380387058657a897d",
+  "46957049853a02d2de0da3470586bb647037a079",
   "utilities/chiron-ledgers/scripts/chiron_ledgers.py",
-  "1bc236e4081b7ff3eaa0e14b4228e72434fbd0d819d8fcf7ff32ff79e466f636"
+  "41b8a87128cacedeb1999d918a171f36faf8c4cf09c76afe45d90ec4bdf2acef"
  ],
  "package/references/patrons/chiron-ledgers/tests/test_chiron_ledgers.py": [
   "horus",
-  "1456ee6d4e4a9af1f08a0d3380387058657a897d",
+  "46957049853a02d2de0da3470586bb647037a079",
   "utilities/chiron-ledgers/tests/test_chiron_ledgers.py",
-  "61f7e2dc43fab8b12bea90b0c80c9096640378debc5fc234a6858afa0795e617"
+  "c7bf20ef920778cbf974fcc84c111f5f3c4a2790916e48decf01d54b212b7761"
+ ],
+ "package/references/patrons/codegen/README.md": [
+  "codegen",
+  "0781f54c02a9a1fa36d65cc1327aea4e6db229a5",
+  "README.md",
+  "bf00e80ab5060e292649e0f25da693c625a7f09d11d033e5ffee79a078e43db8"
+ ],
+ "package/references/patrons/codegen/emit/__init__.py": [
+  "codegen",
+  "0781f54c02a9a1fa36d65cc1327aea4e6db229a5",
+  "emit/__init__.py",
+  "4db523f0529c02d51f5750c6674a057b1500f772e6f3500bdd2ff0118352881b"
+ ],
+ "package/references/patrons/codegen/emit/html.py": [
+  "codegen",
+  "0781f54c02a9a1fa36d65cc1327aea4e6db229a5",
+  "emit/html.py",
+  "29a5fe389a9da4e75629761a9b875e10fecdb0c451c07a8ed5ad753b299bce07"
+ ],
+ "package/references/patrons/codegen/emit/python.py": [
+  "codegen",
+  "0781f54c02a9a1fa36d65cc1327aea4e6db229a5",
+  "emit/python.py",
+  "1d7f7ca44cf5d8c98fd31fd3416014d97965c15cd81d4b1b486808191320b568"
+ ],
+ "package/references/patrons/codegen/emit/typescript.py": [
+  "codegen",
+  "0781f54c02a9a1fa36d65cc1327aea4e6db229a5",
+  "emit/typescript.py",
+  "731298157bcf30e2f7517a9bb70ed0c3842400c77884a3ed82336f1d3647d2da"
+ ],
+ "package/references/patrons/codegen/engine.py": [
+  "codegen",
+  "0781f54c02a9a1fa36d65cc1327aea4e6db229a5",
+  "engine.py",
+  "304581b83652abaa82e04071a735ea4f18913db9a08ba9d2accfded3ba868824"
+ ],
+ "package/references/patrons/codegen/lang/__init__.py": [
+  "codegen",
+  "0781f54c02a9a1fa36d65cc1327aea4e6db229a5",
+  "lang/__init__.py",
+  "25a68433018a56b1cad5a1a846bc615aa9c1de9257e52e084b01205caf7e1cea"
+ ],
+ "package/references/patrons/codegen/lang/html.json": [
+  "codegen",
+  "0781f54c02a9a1fa36d65cc1327aea4e6db229a5",
+  "lang/html.json",
+  "a8af337c3e175de84424984772b33679dc29a7444c7826bc3dad4e5412f73686"
+ ],
+ "package/references/patrons/codegen/lang/pieces.mjs": [
+  "codegen",
+  "0781f54c02a9a1fa36d65cc1327aea4e6db229a5",
+  "lang/pieces.mjs",
+  "78cd703294352e9b2e626151cae2b51bf711298b8231975c67da2cc52d75b266"
+ ],
+ "package/references/patrons/codegen/lang/pieces.py": [
+  "codegen",
+  "0781f54c02a9a1fa36d65cc1327aea4e6db229a5",
+  "lang/pieces.py",
+  "f6d78dd1ddc4276f07b7012db2b44a0652033d48026389cc64aea18989787dd7"
+ ],
+ "package/references/patrons/codegen/lang/typescript.py": [
+  "codegen",
+  "0781f54c02a9a1fa36d65cc1327aea4e6db229a5",
+  "lang/typescript.py",
+  "01c89aa3f9d0b46830dc03da660fd0d89d3191236aba19eeb3ae433ce03ba66e"
+ ],
+ "package/references/patrons/daedalus/PROCEDURE.md": [
+  "daedalus",
+  "d0b58a2d147845c3d8c58bbcdb6da13e773423c9",
+  "skills/daedalus/SKILL.md",
+  "9ea947aa926249ace28e6aa081130202d814558d1134fb03a5fbee9aebdaec0e"
+ ],
+ "package/references/patrons/daedalus/references/doctrine.md": [
+  "daedalus",
+  "d0b58a2d147845c3d8c58bbcdb6da13e773423c9",
+  "skills/daedalus/references/doctrine.md",
+  "91cf381bf66d5a81182bf60dad98ae16218e6c3231009f89414e847f417fc042"
+ ],
+ "package/references/patrons/daedalus/scripts/handshake.py": [
+  "daedalus",
+  "d0b58a2d147845c3d8c58bbcdb6da13e773423c9",
+  "skills/daedalus/scripts/handshake.py",
+  "454d704d0eff120e45f4a1edee65c14c48b647ff3a0fea8feaa475abc1af79df"
  ],
  "package/references/patrons/horus/PROCEDURE.md": [
   "horus",
-  "44a1a07c7c6c7803c7aec8e90b8419bd6f304caf",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/SKILL.md",
-  "aed9228c2c153f91dd6516a236f65ba15c576da4449b2e64ded41acd4eb33443"
- ],
- "package/references/patrons/horus/constellation-lock.json": [
-  "horus",
-  "44a1a07c7c6c7803c7aec8e90b8419bd6f304caf",
-  "skills/horus/constellation-lock.json",
-  "21eaa560421fcbd8b32337ae01d6fb95cdef0fbe6a30c75b17f997c71aa84965"
+  "1efa728be8eaa34eae791cfff2d5fa8a7f8416aa1e7e12ac1f4c82c830a3190c"
  ],
  "package/references/patrons/horus/pin-lock.json": [
   "horus",
-  "44a1a07c7c6c7803c7aec8e90b8419bd6f304caf",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/pin-lock.json",
-  "062eee3d98d1d46bd2a026a8666c019318c01396b9cf4590bf7fc7338df3b650"
+  "0c8b0d6502f2384713b0bb167d848181a889c4e0861078b6888aa23616ead03b"
  ],
  "package/references/patrons/horus/references/agent-execution.md": [
   "horus",
-  "44a1a07c7c6c7803c7aec8e90b8419bd6f304caf",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/references/agent-execution.md",
-  "fa79c5b29a670dd48ffc24097158b9f15591d579417e7368a11e10d5655c63ee"
+  "3488819c5eb961ade64829848ee4b99684028c4e24c01d6a9884d6c216762c18"
  ],
  "package/references/patrons/horus/references/genesis-round.md": [
   "horus",
-  "44a1a07c7c6c7803c7aec8e90b8419bd6f304caf",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/references/genesis-round.md",
-  "7137c7ea45c1a57b54b063b394116e0cb00fd149392d48d91e448ebc5b8e4127"
+  "c4631489423d2ca98ffa24ded973b7372fde484ae5fd61d282aa81eee43cfdd9"
  ],
  "package/references/patrons/horus/references/legis.md": [
   "horus",
-  "44a1a07c7c6c7803c7aec8e90b8419bd6f304caf",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/references/legis.md",
-  "29216bc8267ebc88d7b16406a4ca49af28725b2b73a48bbc2eb1723d7122013d"
+  "ec38de317c64584500e21a0a6af5a77ce3a6920aed4887e7a6b8626471cc4cf5"
  ],
- "package/references/patrons/horus/references/panoptic.md": [
+ "package/references/patrons/horus/references/parallax.md": [
   "horus",
-  "44a1a07c7c6c7803c7aec8e90b8419bd6f304caf",
-  "skills/horus/references/panoptic.md",
-  "32e126ddd2f8bce0f134f7938cacf3b2b99d1678abee8f17bd0a7079a3b4fc5f"
+  "91991588eee45180c8ee71a963620be2485dae74",
+  "skills/horus/references/parallax.md",
+  "6d7bc8a8e704d086ed181a72ebac06022f73e8357f86e804c540257fbdde9c5d"
  ],
  "package/references/patrons/horus/references/swarm-delivery.md": [
   "horus",
-  "44a1a07c7c6c7803c7aec8e90b8419bd6f304caf",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/references/swarm-delivery.md",
-  "51c002b9c9457a01b6261cce63b20af23424fc2ca099e3d0061859a3607eade2"
+  "77ddfb15d495598e3abe53a3b8f541d707477e6f88ffe105356c2cef72af0c7b"
  ],
  "package/references/patrons/horus/scripts/archimedes.py": [
   "horus",
-  "44a1a07c7c6c7803c7aec8e90b8419bd6f304caf",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/scripts/archimedes.py",
   "2cbaa4361a8ec5b7ef45353c1a59695d5ff042b6fa4ea9ddfd0cbd2435e77ac3"
  ],
+ "package/references/patrons/horus/scripts/engines.py": [
+  "horus",
+  "91991588eee45180c8ee71a963620be2485dae74",
+  "skills/horus/scripts/engines.py",
+  "40039818820a31f13d34c247bae99714b13a3d2dc49d8eb8ca7528ed5eb3d438"
+ ],
+ "package/references/patrons/horus/scripts/false_battery.py": [
+  "horus",
+  "91991588eee45180c8ee71a963620be2485dae74",
+  "skills/horus/scripts/false_battery.py",
+  "1f5acdbc17708eee8b291fffdbbdbaf8c52198d3deb240770253c3ea5a75b9ca"
+ ],
  "package/references/patrons/horus/scripts/legis_host.py": [
   "horus",
-  "44a1a07c7c6c7803c7aec8e90b8419bd6f304caf",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/scripts/legis_host.py",
-  "a7c8d17458dae8ee8250c6b375f1cbaa7e4d640fc79dad6c5daafa44996e3507"
+  "5f76b49054a24962b8d0955706825bd16f2370c5759969f32a21ed3b453ad35e"
  ],
- "package/references/patrons/horus/scripts/panoptic.py": [
+ "package/references/patrons/horus/scripts/parallax.py": [
   "horus",
-  "44a1a07c7c6c7803c7aec8e90b8419bd6f304caf",
-  "skills/horus/scripts/panoptic.py",
-  "5c3df9ede332a80e5b1d3d8ef4f952371cea18765aca0544be4b6660767f47a2"
+  "91991588eee45180c8ee71a963620be2485dae74",
+  "skills/horus/scripts/parallax.py",
+  "d8fe8abfec5ff7ff7781c3f64a15a80677dd2d308bcd9b294d44ffcc26115c4f"
+ ],
+ "package/references/patrons/horus/scripts/receipts.py": [
+  "horus",
+  "91991588eee45180c8ee71a963620be2485dae74",
+  "skills/horus/scripts/receipts.py",
+  "3005950fa4dff058ebec930bd46c336d342c4d0b6499089216f60f1d889802e3"
+ ],
+ "package/references/patrons/horus/scripts/scheduler.py": [
+  "horus",
+  "91991588eee45180c8ee71a963620be2485dae74",
+  "skills/horus/scripts/scheduler.py",
+  "c178578ddbc44c9b46a32539ce48aa14ef10cbdd9079b7b5eec89b1e6b79de7b"
+ ],
+ "package/references/patrons/horus/scripts/two_testgens.py": [
+  "horus",
+  "91991588eee45180c8ee71a963620be2485dae74",
+  "skills/horus/scripts/two_testgens.py",
+  "fde4e7492b380ad9d3ddab0b19eccb8f488ba262845e2d34bd48085a3db335f1"
  ],
  "package/references/patrons/jacquard/PROCEDURE.md": [
   "jacquard",
@@ -115,717 +241,957 @@
  ],
  "package/references/patrons/janus/CONTRACT.md": [
   "janus",
-  "20d8e39e9b892b6da625be5fa274a851efd22e90",
+  "fc68899c7bec3ebd21ea911a0a5c3ba883100f94",
   "skills/janus/CONTRACT.md",
-  "69b87997669fd0969314d94634a6b0136d3334e9debcae0d1fe854b0810e9cbc"
+  "3babcc2942df96bffdccd2d26c565f1275c1d87bf0f875b19e6596392fd44a29"
  ],
  "package/references/patrons/janus/PROCEDURE.md": [
   "janus",
-  "20d8e39e9b892b6da625be5fa274a851efd22e90",
+  "fc68899c7bec3ebd21ea911a0a5c3ba883100f94",
   "skills/janus/SKILL.md",
-  "fef1877d4df93f30503ad1190abd4dc541b312bf2c123a39aff4b1c333fb62c3"
+  "6698b0d739a074e75560738872cdb4db96b653f6985f027599d0b0e8b27226c2"
+ ],
+ "package/references/patrons/janus/WORKSHOP.md": [
+  "janus",
+  "5f4f0ba0a008d8f113f38ae7d66c4ad3b77ff3b1",
+  "skills/janus/SKILL.md",
+  "668748ce138c99cd41a44a645fd33e000259491d2ebeb7b5e7f24e4768cedb65"
  ],
  "package/references/patrons/legis/PROCEDURE.md": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/SKILL.md",
   "cb4b892339723bed16caab4adac4009117e8d3b2ec00710afad2b97b5d48d31d"
  ],
  "package/references/patrons/legis/SKILL.md": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/SKILL.md",
   "cb4b892339723bed16caab4adac4009117e8d3b2ec00710afad2b97b5d48d31d"
  ],
  "package/references/patrons/legis/references/Legis.json": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/references/Legis.json",
-  "9e182959565c959adb66064524821da6b7f1bf5dda2301f74ba5f1b81e2fbbef"
+  "1cf6efc3a2157c998a8f8a542f0dda3620e9caed79e62fe4b026e0fb2adf60f9"
  ],
  "package/references/patrons/legis/references/PROCEDURE.md": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/references/PROCEDURE.md",
-  "3b3bde5f55e489fa72e72eb0a95a879a0f8c106ecf810541c599bd56ad17e5a1"
+  "91e0c72b309d9e3c21a63dd053b2b9e7a4ecc21661370709cbb1cc65f58bd06f"
  ],
  "package/references/patrons/legis/references/components.md": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/references/components.md",
-  "78e1c574ace3e30b48388866685443efcfe27a347be106e68f8e316bbf9189b0"
+  "4e8eea449d4a995548d331ca4cc1ca42ee6171452341af21f3343af9cedee373"
+ ],
+ "package/references/patrons/legis/references/contracts.json": [
+  "Legis",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
+  "skills/legis/references/contracts.json",
+  "99983e2094edd76fe04c42d1dad1aa1ae9887fd7e43e871b870432055e4b2cc1"
  ],
  "package/references/patrons/legis/scripts/README.md": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/scripts/README.md",
-  "bb572193dda596e97be2cdf0fcfb0f251bb8d64a75c29384988839d4d14a6e01"
+  "f88fe87bd1f777974bf2437c04da488460a10ec1b6795b45a72bfd8af4b29d95"
  ],
  "package/references/patrons/legis/scripts/audit.py": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/scripts/audit.py",
-  "b407ca33dbf6652859f01d6e78b1a500b79cf710b1faba02c61af418c5a83558"
+  "3c05279c0ddd97faf72e978444e606d5d316d6203e9435aaaa07a7581311180f"
  ],
  "package/references/patrons/legis/scripts/backup.py": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/scripts/backup.py",
-  "735cc0a478a5e21958704c584b9b9561c36905852599b7a99adc944387ef9082"
+  "7e5d54ad4be4af1ee03f00e981d1f8b896a0c13dda88aff377ed7a1f0a942dfb"
  ],
  "package/references/patrons/legis/scripts/book.py": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/scripts/book.py",
-  "6560b6258000226fd5d28daf99739785d425c94c821db39853137c66ff0da2b2"
- ],
- "package/references/patrons/legis/scripts/born.py": [
-  "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
-  "skills/legis/scripts/born.py",
-  "0a3e77064a617ac86566e943793a4f812fa8f11e41fa5cce90b7eceaf959e1ee"
+  "ca1c61534af3776fa78c488edf2b0ea34d9a4b02465470ca732e15e4108f5ea9"
  ],
  "package/references/patrons/legis/scripts/contracts_gen.py": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/scripts/contracts_gen.py",
-  "fdef6b85fba33c62b4d6c7065337107f9c9c2e8b89715904f127fedf2440a39b"
+  "bb85fdff3f0ecf0816332cb35721881751588467afdfce8c4709975b0a5ec995"
+ ],
+ "package/references/patrons/legis/scripts/declarants.py": [
+  "Legis",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
+  "skills/legis/scripts/declarants.py",
+  "2b3e9294316ed5e9b7f5c8079e6327a6287ef547b9a914b361a5950026c02d2f"
+ ],
+ "package/references/patrons/legis/scripts/english.py": [
+  "Legis",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
+  "skills/legis/scripts/english.py",
+  "e79e67425c433640ea3212ee0b2fac3dcf40eabaaa77c42d189385f2d51a8d20"
  ],
  "package/references/patrons/legis/scripts/export.py": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/scripts/export.py",
-  "b01b153f66a9e0a3f3bb8defe31404152213ce48100fab41e89788eefc61fba8"
+  "62539422dc23877e4f5d443afe8b73c5a05cddadf53aab7f0e68062913963e83"
  ],
  "package/references/patrons/legis/scripts/fetch.py": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/scripts/fetch.py",
   "e4b4cda423ba5f5d6347ce75ac72d6f48d16e063765f7ca29e5850f65fa8aaf5"
  ],
- "package/references/patrons/legis/scripts/flow.py": [
+ "package/references/patrons/legis/scripts/holes.py": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
-  "skills/legis/scripts/flow.py",
-  "cef0efbdfbbd9cd49da6280e39f4e91337a5e82caad6c3244a20f5dc2188e251"
- ],
- "package/references/patrons/legis/scripts/flow_py.py": [
-  "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
-  "skills/legis/scripts/flow_py.py",
-  "503f232ed5043c9836ad441684fc0ed750627c7c546aefbd5a38f963c3889eec"
- ],
- "package/references/patrons/legis/scripts/flow_ts.mjs": [
-  "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
-  "skills/legis/scripts/flow_ts.mjs",
-  "266a4cff79056fc313b7c20ce3c5b05d64c3b24a1ec6261224bb836388920016"
+  "521293b8323907ac6a57470984561ccf6411cf9c",
+  "skills/legis/scripts/holes.py",
+  "3700b3c911fd9fbc599109f8956b67209ab0eccab19e276f6305b591809b449d"
  ],
  "package/references/patrons/legis/scripts/index.json": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/scripts/index.json",
-  "5b8e42030bc4f13ef142a61c8252e20763bfd7b0a343aca031f782f1009440b1"
+  "4336a0794cc574bf4113f41be0ef76295edeba2e497409263dcc4986061911eb"
  ],
  "package/references/patrons/legis/scripts/inject.py": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/scripts/inject.py",
   "cfb63bd9fdba4a33c64096493d0955ee5dd2374d82843a047c029c1e33fe8ef9"
  ],
  "package/references/patrons/legis/scripts/keys.py": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/scripts/keys.py",
-  "d062df3e0ae177dbd44cd1539ce1221e8b3b32b14a88a831bfa01838ffc27f6b"
+  "00c1663cf1407dede111be13096b7ac1bc1928ce7d3a6a9c77fca429e72344f7"
  ],
  "package/references/patrons/legis/scripts/legis.py": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/scripts/legis.py",
-  "bcb42f937d4f7db61c6af54524decd5d4504e71e3dc9cbd227da38035ea5f9f1"
+  "3f0a98b416f7d65c882f6c145c9512e4d59681646387acf194da4fdd1edf5a13"
+ ],
+ "package/references/patrons/legis/scripts/locate.py": [
+  "Legis",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
+  "skills/legis/scripts/locate.py",
+  "59bc3ee7d2cdf9bd87ff157cb0def3960397e5d6a760358388167ec806a65377"
  ],
  "package/references/patrons/legis/scripts/relock.py": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/scripts/relock.py",
-  "8813622d98ee3834e1c8ab27aa24e8ba3edc8cc954dd32488edf545fb5aa6bc9"
+  "825c749451ace8f00bfb7b4308cc0f0ce7bf15dccd2956fbceb97cd2db6e4794"
  ],
  "package/references/patrons/legis/scripts/report.py": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/scripts/report.py",
-  "fd641ca6f99b06fec8038356a57c59d1ecf88c2630e5d92950c39c7ba64853e3"
+  "47872593b365f85428347e42b111c7a1ede3f49670baa37a6e1ffbbd7362c380"
  ],
  "package/references/patrons/legis/scripts/run_suite.py": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/scripts/run_suite.py",
-  "24cdaca8e6593d967ed7601c45a1e6261c7620443b3b1a1c976cfb64c77e2017"
+  "414587aaaad7c3c223f21e0b519573f85c9f6220fd53fac18a42de8700c00135"
  ],
  "package/references/patrons/legis/scripts/slices.py": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/scripts/slices.py",
-  "fa514cb7ddda9e655deac22b284d5fef5e4e23a0aa35ed7c5fe07c808f103cda"
+  "e6c0d4d7ddf274f7b3bf9ab60e814589073334e43da65b5c2ecc5e18252bd8f0"
  ],
- "package/references/patrons/legis/scripts/spot_heal.py": [
+ "package/references/patrons/legis/scripts/switch.py": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
-  "skills/legis/scripts/spot_heal.py",
-  "8b43aed59194e2d495c258ec5c571d20862221c0e38ddb0944c09e7fa11f12df"
+  "521293b8323907ac6a57470984561ccf6411cf9c",
+  "skills/legis/scripts/switch.py",
+  "9fef505d46f6831ccdf83845343e18c26d6b3da222f0c654ddff859cee064e4a"
+ ],
+ "package/references/patrons/legis/scripts/testgen.py": [
+  "Legis",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
+  "skills/legis/scripts/testgen.py",
+  "c9f362e795a523539c9e98f93ff63334971a6c8e38dad2010f417226f8926505"
  ],
  "package/references/patrons/legis/scripts/tombstone.py": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/scripts/tombstone.py",
-  "5a9965c2bdabc95807cb6e1c4554a199d20719f93848828585c627a19d7c0137"
+  "c88d152e3c5d9e97e1f1cfbbc6901ed8593bf30c2f67f10a872c81760ce112e1"
  ],
  "package/references/patrons/legis/scripts/ts_nodes.mjs": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/scripts/ts_nodes.mjs",
-  "9659ff5dfbc06bdd5da83505726d627149cf227f7a1ebd8e0dead7d443b60a21"
+  "9ba9ad43020dab4ac5353e977d2010e04821853f42dac8036ed65a547e60a22a"
+ ],
+ "package/references/patrons/legis/scripts/versions.py": [
+  "Legis",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
+  "skills/legis/scripts/versions.py",
+  "d79061efb14b313389a8ac1ef5df9151ddf3b574b00cb2ed2e24d780b9a7d0e6"
  ],
  "package/references/patrons/legis/scripts/walk.py": [
   "Legis",
-  "c37508ddf70e78f6d25e6b026313a389c4e11227",
+  "521293b8323907ac6a57470984561ccf6411cf9c",
   "skills/legis/scripts/walk.py",
   "5f3b82aa0a9631c4badfd9f03bebdf5f48a396f5e2a7162070fe5180fe2118a2"
  ],
  "package/references/patrons/lovelace/PROCEDURE.md": [
   "lovelace",
-  "1196d82a4ea38eb61076860b92c596cc71c6a500",
+  "d4969169c5fc6113706b7add98289396d0b42083",
   "skills/lovelace/SKILL.md",
-  "25ba99109ddb7ce4cb1b4c239c1fd8f518513c35ab601c131400f24a39fcaee6"
+  "c808d5eb4f09602cd467b3ec901cf32a03d6835b987bf6bce9e33e47d8164004"
  ],
  "package/references/patrons/lovelace/scripts/parallax.py": [
   "lovelace",
-  "1196d82a4ea38eb61076860b92c596cc71c6a500",
+  "d4969169c5fc6113706b7add98289396d0b42083",
   "skills/lovelace/scripts/parallax.py",
-  "a165436fee1d8bea295484448408c4de88afe01b10bf878746a27a3328d4f5ba"
+  "d8fe8abfec5ff7ff7781c3f64a15a80677dd2d308bcd9b294d44ffcc26115c4f"
  ],
- "package/references/patrons/reaper/PROCEDURE.md": [
-  "reaper",
-  "95832e208f9462b1a0853a1596c98b04684850a7",
-  "skills/reaper/SKILL.md",
-  "1fffd52a6cc676c0987a8ab6877a1ff456dd920086906f3723e4b740198f6e7c"
+ "package/references/patrons/oraclecompiler/README.md": [
+  "oracle-compiler",
+  "3052c17a93e015ebda8159e620239a1fdfa383f6",
+  "README.md",
+  "48e744acf87e93e9cc528dd9ffa7e0dcc6ea1ecc33dc55231e3fa3096481f96a"
  ],
- "package/references/patrons/reaper/reaper.py": [
-  "reaper",
-  "95832e208f9462b1a0853a1596c98b04684850a7",
-  "skills/reaper/reaper.py",
-  "4328bc12a04886822348d5963869faa95ee8e3a105b2b11405680db420ec3b31"
+ "package/references/patrons/oraclecompiler/emit/__init__.py": [
+  "oracle-compiler",
+  "3052c17a93e015ebda8159e620239a1fdfa383f6",
+  "emit/__init__.py",
+  "4db523f0529c02d51f5750c6674a057b1500f772e6f3500bdd2ff0118352881b"
+ ],
+ "package/references/patrons/oraclecompiler/emit/repair.py": [
+  "oracle-compiler",
+  "3052c17a93e015ebda8159e620239a1fdfa383f6",
+  "emit/repair.py",
+  "9d7c26b676a2f7b72adac25763c1485ac2c1b354499cc1031ebbbc767d7f802c"
+ ],
+ "package/references/patrons/oraclecompiler/engine.py": [
+  "oracle-compiler",
+  "3052c17a93e015ebda8159e620239a1fdfa383f6",
+  "engine.py",
+  "304581b83652abaa82e04071a735ea4f18913db9a08ba9d2accfded3ba868824"
+ ],
+ "package/references/patrons/oraclecompiler/lang/__init__.py": [
+  "oracle-compiler",
+  "3052c17a93e015ebda8159e620239a1fdfa383f6",
+  "lang/__init__.py",
+  "e025d901013ae577edf113944f156c81731e768b57514f8093f962ad9afc9d4d"
+ ],
+ "package/references/patrons/oraclecompiler/lang/python.py": [
+  "oracle-compiler",
+  "3052c17a93e015ebda8159e620239a1fdfa383f6",
+  "lang/python.py",
+  "d4f51e741e4bc22210671726d8c148551672d3a7e9323ba8677ba84c77aa7fb8"
+ ],
+ "package/references/patrons/oraclecompiler/lang/typescript.mjs": [
+  "oracle-compiler",
+  "3052c17a93e015ebda8159e620239a1fdfa383f6",
+  "lang/typescript.mjs",
+  "0327b8b1c2e9c15bdbdaaf4a157ed5f70709479550cbfc7ffeecb6ac5576ff03"
+ ],
+ "package/references/patrons/oraclecompiler/lang/typescript.py": [
+  "oracle-compiler",
+  "3052c17a93e015ebda8159e620239a1fdfa383f6",
+  "lang/typescript.py",
+  "95b7fc6d3fa213159594bae246becb5ba9bce29d2b09574c40d3c3a8dbcb914d"
+ ],
+ "package/references/patrons/specgen/README.md": [
+  "specgen",
+  "ac1d54a3cd55062caf2b9639bdddb9c19d540a27",
+  "README.md",
+  "ced129e14db68417c3ef47ef9c30af2fecf117dea0cc348e856b529ece7608b2"
+ ],
+ "package/references/patrons/specgen/specgen.py": [
+  "specgen",
+  "ac1d54a3cd55062caf2b9639bdddb9c19d540a27",
+  "specgen.py",
+  "45cc95f7215c6d85b8d6e69f77a08079a6f68439eed9b4ac6b03c57d3a2b2d37"
  ],
  "package/references/patrons/supergit/PROCEDURE.md": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/SKILL.md",
-  "d4473cef2cd97b61e584202cbe9ba955ffde5d87a42d9116653787bd6b64f6e5"
+  "c223bd3afc5d020289c970274848f08c3c11f9595eec74fc2d270378fd248875"
  ],
  "package/references/patrons/supergit/references/doctrine.md": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/references/doctrine.md",
-  "37c74794b9f4bd445ca11e4f03055365385e39f16a42f08a4f8c9abe482308f3"
+  "97614e7dfac2074d5d135605e36e9fe4fb0ba103dace7e54684c5739d700a435"
  ],
  "package/references/patrons/supergit/scripts/index.py": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/scripts/index.py",
   "613b872f0ab51d205b8054de7743cc07263a0b672801d4475c7fa84db34f1f94"
  ],
  "package/references/patrons/supergit/scripts/supergit/__init__.py": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/scripts/supergit/__init__.py",
-  "deaca0bd31c899d1f5aa70a193185bf8f8fd9344bfa6c0985573e2b20513ea1d"
+  "c77717d1b677385dc554513be8333247922a54785e82ceaffad303a5ef12979c"
  ],
  "package/references/patrons/supergit/scripts/supergit/__main__.py": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/scripts/supergit/__main__.py",
   "a3ee425a087120fef4bdc3d0fb9c5e1b292f5c41ce09143b09a9ceb2243a2670"
  ],
  "package/references/patrons/supergit/scripts/supergit/hashing.py": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/scripts/supergit/hashing.py",
-  "8c6052c91b058508454c2697d11bfc5ea0846afb481e698a273054e1c608333f"
+  "17acf3eaeefcce9f31b8d9e47c76561565a36b9751ab47823b61759b0b0256c5"
  ],
  "package/references/patrons/supergit/scripts/supergit/patch.py": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/scripts/supergit/patch.py",
-  "e9e08305c8e1bdec9d12eb28ac1b4d74904e3b8f82b93fedb821ae006754fd5b"
+  "2863bed37e4b8fef0c10fb92280a9baf46f91e9bb3bcb5781ee338b0e0052f6b"
  ],
  "package/references/patrons/supergit/scripts/supergit/replay.py": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/scripts/supergit/replay.py",
-  "531fd609e37009ec07d0dd77ac0955ecbbcdf19283f34b3d139524ea43de7ca0"
+  "43e9c6c1f9f35af989f0bad4c82062e374e1692f7e4fa758b5dacbe61037a144"
+ ],
+ "package/references/patrons/testgen/README.md": [
+  "testgen",
+  "4fc3dd4974e0292bd7d015bd44fdc545569ab418",
+  "README.md",
+  "d38bcc99e44e90c63d70f309a427cba37e804c5f19e8cd14b9b11b7ba049cbdc"
+ ],
+ "package/references/patrons/testgen/built.py": [
+  "testgen",
+  "4fc3dd4974e0292bd7d015bd44fdc545569ab418",
+  "built.py",
+  "5a6a13cf723950f8d1264010191ea58419608cc5d5b3429ebe726e4aac16ff3b"
+ ],
+ "package/references/patrons/testgen/emit/__init__.py": [
+  "testgen",
+  "4fc3dd4974e0292bd7d015bd44fdc545569ab418",
+  "emit/__init__.py",
+  "4db523f0529c02d51f5750c6674a057b1500f772e6f3500bdd2ff0118352881b"
+ ],
+ "package/references/patrons/testgen/emit/tests.py": [
+  "testgen",
+  "4fc3dd4974e0292bd7d015bd44fdc545569ab418",
+  "emit/tests.py",
+  "3b7ba8bc309b5fd22d9f2d0b3bda933157440fd11f94b77968668d10b6a1af46"
+ ],
+ "package/references/patrons/testgen/enclosure.py": [
+  "testgen",
+  "4fc3dd4974e0292bd7d015bd44fdc545569ab418",
+  "enclosure.py",
+  "91adb0f4847a715b9ff13a890a94d1240307945996a4155832f7d92d10206dea"
+ ],
+ "package/references/patrons/testgen/engine.py": [
+  "testgen",
+  "4fc3dd4974e0292bd7d015bd44fdc545569ab418",
+  "engine.py",
+  "304581b83652abaa82e04071a735ea4f18913db9a08ba9d2accfded3ba868824"
+ ],
+ "package/references/patrons/testgen/mechanical.py": [
+  "testgen",
+  "4fc3dd4974e0292bd7d015bd44fdc545569ab418",
+  "mechanical.py",
+  "978c88fd274c00648aeb375ab5f52f30a10672270f495ae93ea503d0a3a3f6b9"
  ],
  "package/references/patrons/triple-hecate/PROCEDURE.md": [
   "triple-hecate",
-  "e3e8ad786ef28187a4db7a78c5d70cdd1669ddfa",
+  "0857ec73b20a43ad9787dc6544cf699b3d752605",
   "skills/triple-hecate/SKILL.md",
   "b0c53063adada6c06f0bad8237eca75ffab9657922e72290f38f2dc78a59325a"
  ],
  "package/references/patrons/triple-hecate/SUPERGIT.md": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/SKILL.md",
-  "d4473cef2cd97b61e584202cbe9ba955ffde5d87a42d9116653787bd6b64f6e5"
+  "c223bd3afc5d020289c970274848f08c3c11f9595eec74fc2d270378fd248875"
+ ],
+ "package/references/patrons/triple-hecate/WORKSHOP.md": [
+  "triple-hecate",
+  "e4b0f8324d500c771400379dad6e273ff06974c6",
+  "skills/triple-hecate/SKILL.md",
+  "5231e03dc4bf028703e58eba8e4b5a1fe94cb2ad71cfc5de541c0bbac60aa388"
  ],
  "package/references/patrons/triple-hecate/assets/cell-catalogue.tsv": [
   "triple-hecate",
-  "e3e8ad786ef28187a4db7a78c5d70cdd1669ddfa",
+  "0857ec73b20a43ad9787dc6544cf699b3d752605",
   "skills/triple-hecate/assets/cell-catalogue.tsv",
-  "9aa67bae3a90f9f31d7ea87b843ff1d94ec42bbd68ce716f9fd054df132549be"
+  "a6ae920b26ba2d6ffb1e340fad9abc36eaf32d970c96d7679a162dbe1c8e9771"
  ],
  "package/references/patrons/triple-hecate/references/doctrine.md": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/references/doctrine.md",
-  "37c74794b9f4bd445ca11e4f03055365385e39f16a42f08a4f8c9abe482308f3"
+  "97614e7dfac2074d5d135605e36e9fe4fb0ba103dace7e54684c5739d700a435"
  ],
  "package/references/patrons/triple-hecate/references/legacy/ecta-spec.md": [
   "triple-hecate",
-  "e3e8ad786ef28187a4db7a78c5d70cdd1669ddfa",
+  "0857ec73b20a43ad9787dc6544cf699b3d752605",
   "skills/triple-hecate/references/legacy/ecta-spec.md",
   "7573689e9616e7122e20b7c42400bd8b8089679b778ae30610c0e0b61044e4ac"
  ],
  "package/references/patrons/triple-hecate/references/legacy/three-tier-doctrine.md": [
   "triple-hecate",
-  "e3e8ad786ef28187a4db7a78c5d70cdd1669ddfa",
+  "0857ec73b20a43ad9787dc6544cf699b3d752605",
   "skills/triple-hecate/references/legacy/three-tier-doctrine.md",
   "97194d0030b4f6979a9ab232dd199f7ed40931f3dd27d8272481484324215b03"
  ],
  "package/references/patrons/triple-hecate/references/triple_hecate.md": [
   "triple-hecate",
-  "e3e8ad786ef28187a4db7a78c5d70cdd1669ddfa",
+  "0857ec73b20a43ad9787dc6544cf699b3d752605",
   "skills/triple-hecate/references/triple_hecate.md",
-  "a8714643eb6bfd6dc94466801129f799fa871924f4a10697c2f03affdf533566"
+  "a1a15e4362e44ed2d4ced31c433cfc481c3013c71931a4128b2bb245f9a1c227"
  ],
  "package/references/patrons/triple-hecate/scripts/build_cell_catalogue.py": [
   "triple-hecate",
-  "e3e8ad786ef28187a4db7a78c5d70cdd1669ddfa",
+  "0857ec73b20a43ad9787dc6544cf699b3d752605",
   "skills/triple-hecate/scripts/build_cell_catalogue.py",
-  "bf1f23252fc56a0195307835f9ebc51beed4f31e2842039a933f25d528dedad9"
+  "9d7889ff492d7800a5fd01e01139711398b09373e037f7e0b0ab29ff3fc617f6"
  ],
  "package/references/patrons/triple-hecate/scripts/hecate_hash.py": [
   "triple-hecate",
-  "e3e8ad786ef28187a4db7a78c5d70cdd1669ddfa",
+  "0857ec73b20a43ad9787dc6544cf699b3d752605",
   "skills/triple-hecate/scripts/hecate_hash.py",
   "aba3fe0dbd7dc16676828b11626966526d1507e5547a7c61aa39278454cf3248"
  ],
  "package/references/patrons/triple-hecate/scripts/index.py": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/scripts/index.py",
   "613b872f0ab51d205b8054de7743cc07263a0b672801d4475c7fa84db34f1f94"
  ],
  "package/references/patrons/triple-hecate/scripts/supergit/__init__.py": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/scripts/supergit/__init__.py",
-  "deaca0bd31c899d1f5aa70a193185bf8f8fd9344bfa6c0985573e2b20513ea1d"
+  "c77717d1b677385dc554513be8333247922a54785e82ceaffad303a5ef12979c"
  ],
  "package/references/patrons/triple-hecate/scripts/supergit/__main__.py": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/scripts/supergit/__main__.py",
   "a3ee425a087120fef4bdc3d0fb9c5e1b292f5c41ce09143b09a9ceb2243a2670"
  ],
  "package/references/patrons/triple-hecate/scripts/supergit/hashing.py": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/scripts/supergit/hashing.py",
-  "8c6052c91b058508454c2697d11bfc5ea0846afb481e698a273054e1c608333f"
+  "17acf3eaeefcce9f31b8d9e47c76561565a36b9751ab47823b61759b0b0256c5"
  ],
  "package/references/patrons/triple-hecate/scripts/supergit/patch.py": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/scripts/supergit/patch.py",
-  "e9e08305c8e1bdec9d12eb28ac1b4d74904e3b8f82b93fedb821ae006754fd5b"
+  "2863bed37e4b8fef0c10fb92280a9baf46f91e9bb3bcb5781ee338b0e0052f6b"
  ],
  "package/references/patrons/triple-hecate/scripts/supergit/replay.py": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/scripts/supergit/replay.py",
-  "531fd609e37009ec07d0dd77ac0955ecbbcdf19283f34b3d139524ea43de7ca0"
+  "43e9c6c1f9f35af989f0bad4c82062e374e1692f7e4fa758b5dacbe61037a144"
  ],
  "package/references/patrons/triple-hecate/supergit.json": [
   "triple-hecate",
-  "e3e8ad786ef28187a4db7a78c5d70cdd1669ddfa",
+  "0857ec73b20a43ad9787dc6544cf699b3d752605",
   "skills/triple-hecate/supergit.json",
   "5b2e3b8f5475be08f383a00a5c4d66accadf80287f4ee62561b145346c8cc1fd"
  ],
  "package/references/patrons/trismegistus/PROCEDURE.md": [
   "trismegistus",
-  "25a93b38a432e6e759d9da13bc644e53f9c3a56e",
+  "1edc943df33cb28ff9147183e79ea727198ddf48",
   "skills/trismegistus/SKILL.md",
-  "70ddce0b62fd0053e8490e1c04012419ec98d098b21b79982607465cfb31c4c6"
+  "f1626f919d92ce33504ca435a11a0a35c9f2878b30a86d97ac162466eb63759a"
  ],
  "package/references/patrons/trismegistus/SUPERGIT.md": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/SKILL.md",
-  "d4473cef2cd97b61e584202cbe9ba955ffde5d87a42d9116653787bd6b64f6e5"
+  "c223bd3afc5d020289c970274848f08c3c11f9595eec74fc2d270378fd248875"
  ],
  "package/references/patrons/trismegistus/references/doctrine.md": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/references/doctrine.md",
-  "37c74794b9f4bd445ca11e4f03055365385e39f16a42f08a4f8c9abe482308f3"
+  "97614e7dfac2074d5d135605e36e9fe4fb0ba103dace7e54684c5739d700a435"
  ],
  "package/references/patrons/trismegistus/references/trismegistus.md": [
   "trismegistus",
-  "25a93b38a432e6e759d9da13bc644e53f9c3a56e",
+  "1edc943df33cb28ff9147183e79ea727198ddf48",
   "skills/trismegistus/references/trismegistus.md",
-  "bb11f0a5a13be10a2eebc59803b1e1de94769390ddfde9e8e06354a26050888b"
+  "21a6dff026fb79574746d38706ee8e4e018fc96c7f77755fb5f1df4d2dc3890b"
  ],
  "package/references/patrons/trismegistus/scripts/index.py": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/scripts/index.py",
   "613b872f0ab51d205b8054de7743cc07263a0b672801d4475c7fa84db34f1f94"
  ],
  "package/references/patrons/trismegistus/scripts/supergit/__init__.py": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/scripts/supergit/__init__.py",
-  "deaca0bd31c899d1f5aa70a193185bf8f8fd9344bfa6c0985573e2b20513ea1d"
+  "c77717d1b677385dc554513be8333247922a54785e82ceaffad303a5ef12979c"
  ],
  "package/references/patrons/trismegistus/scripts/supergit/__main__.py": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/scripts/supergit/__main__.py",
   "a3ee425a087120fef4bdc3d0fb9c5e1b292f5c41ce09143b09a9ceb2243a2670"
  ],
  "package/references/patrons/trismegistus/scripts/supergit/hashing.py": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/scripts/supergit/hashing.py",
-  "8c6052c91b058508454c2697d11bfc5ea0846afb481e698a273054e1c608333f"
+  "17acf3eaeefcce9f31b8d9e47c76561565a36b9751ab47823b61759b0b0256c5"
  ],
  "package/references/patrons/trismegistus/scripts/supergit/patch.py": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/scripts/supergit/patch.py",
-  "e9e08305c8e1bdec9d12eb28ac1b4d74904e3b8f82b93fedb821ae006754fd5b"
+  "2863bed37e4b8fef0c10fb92280a9baf46f91e9bb3bcb5781ee338b0e0052f6b"
  ],
  "package/references/patrons/trismegistus/scripts/supergit/replay.py": [
   "supergit",
-  "dc2b183b74687e7d7d1891b1ffaec503655ade5f",
+  "fe0e965351efcf8777651894783e77f3f55f4c85",
   "skills/supergit/scripts/supergit/replay.py",
-  "531fd609e37009ec07d0dd77ac0955ecbbcdf19283f34b3d139524ea43de7ca0"
+  "43e9c6c1f9f35af989f0bad4c82062e374e1692f7e4fa758b5dacbe61037a144"
  ],
  "package/references/patrons/trismegistus/scripts/trismegistus_hash.py": [
   "trismegistus",
-  "25a93b38a432e6e759d9da13bc644e53f9c3a56e",
+  "1edc943df33cb28ff9147183e79ea727198ddf48",
   "skills/trismegistus/scripts/trismegistus_hash.py",
   "a8a2717aadd4d819befd20dd517daf43ed0976c49179aa84546b5b2dc488bcf4"
  ],
  "package/references/patrons/trismegistus/supergit.json": [
   "trismegistus",
-  "25a93b38a432e6e759d9da13bc644e53f9c3a56e",
+  "1edc943df33cb28ff9147183e79ea727198ddf48",
   "skills/trismegistus/supergit.json",
   "5b2e3b8f5475be08f383a00a5c4d66accadf80287f4ee62561b145346c8cc1fd"
  ],
  "shipped/skills/horus/SKILL.md": [
   "horus",
-  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/SKILL.md",
-  "f72b2aeb94a747a28c490adf1b210bf721c302a5d401a5bc93650e8eb17741fa"
- ],
- "shipped/skills/horus/constellation-lock.json": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
-  "skills/horus/constellation-lock.json",
-  "21eaa560421fcbd8b32337ae01d6fb95cdef0fbe6a30c75b17f997c71aa84965"
+  "1efa728be8eaa34eae791cfff2d5fa8a7f8416aa1e7e12ac1f4c82c830a3190c"
  ],
  "shipped/skills/horus/pin-lock.json": [
   "horus",
-  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/pin-lock.json",
   "0c8b0d6502f2384713b0bb167d848181a889c4e0861078b6888aa23616ead03b"
  ],
  "shipped/skills/horus/references/agent-execution.md": [
   "horus",
-  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/references/agent-execution.md",
   "3488819c5eb961ade64829848ee4b99684028c4e24c01d6a9884d6c216762c18"
  ],
  "shipped/skills/horus/references/genesis-round.md": [
   "horus",
-  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/references/genesis-round.md",
   "c4631489423d2ca98ffa24ded973b7372fde484ae5fd61d282aa81eee43cfdd9"
  ],
  "shipped/skills/horus/references/legis.md": [
   "horus",
-  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/references/legis.md",
-  "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+  "ec38de317c64584500e21a0a6af5a77ce3a6920aed4887e7a6b8626471cc4cf5"
+ ],
+ "shipped/skills/horus/references/parallax.md": [
+  "horus",
+  "91991588eee45180c8ee71a963620be2485dae74",
+  "skills/horus/references/parallax.md",
+  "6d7bc8a8e704d086ed181a72ebac06022f73e8357f86e804c540257fbdde9c5d"
  ],
  "shipped/skills/horus/references/swarm-delivery.md": [
   "horus",
-  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/references/swarm-delivery.md",
   "77ddfb15d495598e3abe53a3b8f541d707477e6f88ffe105356c2cef72af0c7b"
  ],
  "shipped/skills/horus/scripts/archimedes.py": [
   "horus",
-  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/scripts/archimedes.py",
   "2cbaa4361a8ec5b7ef45353c1a59695d5ff042b6fa4ea9ddfd0cbd2435e77ac3"
  ],
  "shipped/skills/horus/scripts/engines.py": [
   "horus",
-  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/scripts/engines.py",
   "40039818820a31f13d34c247bae99714b13a3d2dc49d8eb8ca7528ed5eb3d438"
  ],
  "shipped/skills/horus/scripts/false_battery.py": [
   "horus",
-  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/scripts/false_battery.py",
-  "ea0064d3bb0160bd5e53efcdfbde2d394b80b37872a77111af9a1e4f560a7236"
+  "1f5acdbc17708eee8b291fffdbbdbaf8c52198d3deb240770253c3ea5a75b9ca"
  ],
  "shipped/skills/horus/scripts/legis_host.py": [
   "horus",
-  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/scripts/legis_host.py",
-  "3dce2d052552b69921d9f9cdbd6f12ed84da5bd63ee0dabdf6bf1e36d8f788b1"
+  "5f76b49054a24962b8d0955706825bd16f2370c5759969f32a21ed3b453ad35e"
  ],
  "shipped/skills/horus/scripts/parallax.py": [
   "horus",
-  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/scripts/parallax.py",
   "d8fe8abfec5ff7ff7781c3f64a15a80677dd2d308bcd9b294d44ffcc26115c4f"
  ],
  "shipped/skills/horus/scripts/receipts.py": [
   "horus",
-  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/scripts/receipts.py",
   "3005950fa4dff058ebec930bd46c336d342c4d0b6499089216f60f1d889802e3"
  ],
  "shipped/skills/horus/scripts/scheduler.py": [
   "horus",
-  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/scripts/scheduler.py",
   "c178578ddbc44c9b46a32539ce48aa14ef10cbdd9079b7b5eec89b1e6b79de7b"
  ],
  "shipped/skills/horus/scripts/two_testgens.py": [
   "horus",
-  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "91991588eee45180c8ee71a963620be2485dae74",
   "skills/horus/scripts/two_testgens.py",
   "fde4e7492b380ad9d3ddab0b19eccb8f488ba262845e2d34bd48085a3db335f1"
  ],
  "shipped/test_parallax_host.py": [
   "horus",
-  "80813ea3f6705197e3c248b7c2582172a204e83d",
-  "test_panoptic_host.py",
-  "f1c7800381be99629703c88771f77e405a704917fa55f73a45da377d9efebbd4"
+  "91991588eee45180c8ee71a963620be2485dae74",
+  "test_parallax_host.py",
+  "9dc6b94bfba51a0a273df9febaf38ba7fa120995741f80bd061e1eace66a4b9a"
  ],
  "skills/chiron-constellation/SKILL.md": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/chiron-constellation/SKILL.md",
-  "abd732eaac5e0b43b7c1ae1b0f91797b8db617c4053c968af64fd67a40d49aff"
+  "5fb32d2800d570526ae86f0ab31d245f08a0a3aac27f1749f49ae56e1b0c8e50"
  ],
  "skills/chiron-constellation/doctrine/authority.md": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/chiron-constellation/doctrine/authority.md",
   "00af18e20a35af70318c2e225288e9a9aa1b809f65ef279d2e0355c860167e1b"
  ],
  "skills/chiron-constellation/doctrine/build.md": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/chiron-constellation/doctrine/build.md",
   "d7892162728f1043f1f1000d41f89dfe25989a3dc6b9b0bd8f298d1159f7ed5d"
  ],
  "skills/chiron-constellation/doctrine/index.json": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/chiron-constellation/doctrine/index.json",
-  "dac221a84f632f0c225ee39db75dcab7e00c5ea97457873b90ac3a5603d8c1f2"
+  "a3a32f140542f62b63aa1d9c774d147689940a3f3561402524e9eb8a1bd6f064"
  ],
  "skills/chiron-constellation/doctrine/judging.md": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/chiron-constellation/doctrine/judging.md",
   "d13ce45961bde88b76d2b111538f6bb18be88f50d5fe3db928c3c86c05952a87"
  ],
  "skills/chiron-constellation/doctrine/records.md": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/chiron-constellation/doctrine/records.md",
-  "0294a93c18c254817c6c9b2fa492c2c0ec5d931aa807cf6b1beb216d77340ea1"
+  "c0197dccc9af2f3326c9f612f457e1c456110007848913e3a775f9ffe273dd6b"
  ],
  "skills/chiron-constellation/doctrine/release.md": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/chiron-constellation/doctrine/release.md",
   "273d5b870e350b32df1e2288f1fa4e84b67512eb8d97b2d6fb8c2c1205e0104c"
  ],
  "skills/chiron-constellation/doctrine/tests.md": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/chiron-constellation/doctrine/tests.md",
   "5bee98904bb8951434686ae6186a156569b7859f74dd59a5befc39d226a8cd47"
  ],
  "skills/chiron-constellation/references/INSTALL.md": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/chiron-constellation/references/INSTALL.md",
-  "cd2d88d74589f35e3cdb3205e03561d8e8be959ed7296b9f97181cd35678c3c3"
+  "3653718d967ea9d8262af5cfbb37174c4b16fb45543503b41f67aac768b9e7f4"
  ],
  "skills/chiron-constellation/references/compendium-index.json": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/chiron-constellation/references/compendium-index.json",
-  "46f7f40e96dbf672c00813377952581fefa73ac3926461cdf5289116600a46d4"
+  "be1dbe130e44be99c31b2e1cd5434f0b040bedc170c45c94ba111b921d55d499"
  ],
  "skills/chiron-constellation/references/constellation-lock.json": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/chiron-constellation/references/constellation-lock.json",
-  "08fc0939404874f98b361567966470523e6a6b6aaf51596b68bbeea71137bb26"
+  "e623f10bb2bfde6ef52667e9156d72f33d500f978048ed58e7f19ca7d395c3b2"
  ],
  "skills/chiron-constellation/references/construction-loop.md": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/chiron-constellation/references/construction-loop.md",
-  "7a000edba652ec3a9e8e26e8f6d128990af45a00f3ffd173140c11f6ebf160d0"
+  "f5acc33f45ba4232dc14c933f03cb16246787a33bbb6568912f36215251b6213"
  ],
  "skills/chiron-constellation/references/host-binding.md": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/chiron-constellation/references/host-binding.md",
-  "373b3dbaaff76a32dcf34e90a14b2b7131ff8c92810565a99d0fc3529956476e"
+  "4822176b3467a7dce388a1492942bb5bc2985a9b202444e8a2e7521a3a6cf7b7"
+ ],
+ "skills/chiron-constellation/references/lightboard.md": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/chiron-constellation/references/lightboard.md",
+  "afacddc2c38b77ad1533711d0bc12d0f0631582424f50993187e4865b31fa1f1"
+ ],
+ "skills/chiron-constellation/references/narrator.md": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/chiron-constellation/references/narrator.md",
+  "7f37c74cba96928e3bb74fe0317d293961646927f6782c392f889c656cda1b20"
  ],
  "skills/chiron-constellation/references/pantheon-rail.json": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/chiron-constellation/references/pantheon-rail.json",
-  "84082179b94e9a23f4e6f87d23fa304dfa27be42aa39f439b4c6ad4d7e5d7ede"
+  "b1cb0791025ce0222d67dd70ba0dfd472a71ac3bfd62b905ecdedaa1f56e3dd6"
  ],
  "skills/chiron-constellation/references/rail-execution.md": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/chiron-constellation/references/rail-execution.md",
-  "464e1eaa5aa4e159cc834ad20c58217abd8afc41cf3710c5dd2789d90aa5f774"
+  "759468139ff70dbd24847519cefd093dfbfc2a714849d219c9c2228e9ef8ae4c"
  ],
  "skills/chiron-constellation/references/rail-validation.json": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/chiron-constellation/references/rail-validation.json",
-  "61562f9166fe6d731b5c7644d6f0a36a84582231be81ede87693f6d3780f2398"
+  "a992c00821ae1fe3951d65ff209755426d22a0610f92b3ecdedc5f24d7198030"
  ],
  "skills/chiron-constellation/references/universe-template.json": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/chiron-constellation/references/universe-template.json",
-  "eeff69b888c7c43ff2d538bfe5aa9dbdf64064abccf335a0914c700d6efa07fa"
+  "0974e7b7997277e62a107c412ac919da0c097752736fd8dbfa3a5836f9f1d054"
+ ],
+ "skills/chiron-constellation/references/workshop.md": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/chiron-constellation/references/workshop.md",
+  "179cf593561e825529e5b1e4f47be5ad6f4637d5ba7746486df3be1826b3d9ee"
+ ],
+ "skills/chiron-constellation/scripts/audit_session.py": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/chiron-constellation/scripts/audit_session.py",
+  "2e3818a22d1beb2e182e6db05fe735bf51f755e281db1be48bf35a451f0a3ed1"
+ ],
+ "skills/chiron-constellation/scripts/chiron.py": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/chiron-constellation/scripts/chiron.py",
+  "db0f2a7f3bd27397342f135e6df895dd460d7bc458621dc1b1d9c53f35e28d5a"
  ],
  "skills/chiron-constellation/scripts/convergence.py": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/chiron-constellation/scripts/convergence.py",
   "721506f29649374c859ab8e13761a321f45cce62f904f7db1af7625e37a13393"
  ],
  "skills/chiron-constellation/scripts/dispatch.py": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/chiron-constellation/scripts/dispatch.py",
-  "f79d36998c65e2a989d5f0e3a6019ed8ddfdef6a102a5e026861a602ba268b34"
+  "1fbfc36c3ed5b017fa3399caf94786c1bbc1341994b45b8c05dd25d995ef506a"
+ ],
+ "skills/chiron-constellation/scripts/install_lightboard.py": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/chiron-constellation/scripts/install_lightboard.py",
+  "12343aad3304f220bb262ab7ef9e5ef540b8c6c772e5b961a2efecaa6623502d"
+ ],
+ "skills/chiron-constellation/scripts/lightboard_hook.py": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/chiron-constellation/scripts/lightboard_hook.py",
+  "e5fc1ab3717c703210673deaf84fdaa63dca1ce9ed2abbdbd9e4c047d27a7488"
+ ],
+ "skills/chiron-constellation/scripts/lightboard_link.py": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/chiron-constellation/scripts/lightboard_link.py",
+  "554efd9fee69aa8a31c0fa08dc47a8fd31d9f124b977d2cac73cd2819f151015"
+ ],
+ "skills/chiron-constellation/scripts/lightboard_pipeline.py": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/chiron-constellation/scripts/lightboard_pipeline.py",
+  "d112a8127d1b01dc344d3dd00ba0d2f2ba0b6803f63259b7eaddf8775a8c788a"
+ ],
+ "skills/chiron-constellation/scripts/lightboard_rollout.py": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/chiron-constellation/scripts/lightboard_rollout.py",
+  "2d89b5f4faa87df6f517033caec8920a0e7b716639e871ab6103a85539ad2d30"
+ ],
+ "skills/chiron-constellation/scripts/lightboard_store.py": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/chiron-constellation/scripts/lightboard_store.py",
+  "1aa88512ded7d7f2087edc47269994e1f7f392d21365381c7a681bb12a556754"
+ ],
+ "skills/chiron-constellation/scripts/rail_activity.py": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/chiron-constellation/scripts/rail_activity.py",
+  "2728f02aca44851f1d61d458a243149d3b578a07b0621e4f11bda1c737f8528f"
+ ],
+ "skills/chiron-constellation/scripts/swarm.py": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/chiron-constellation/scripts/swarm.py",
+  "e486a7672079e238834d47e954e69d692d9a4b12f39c870924f3669d919434f1"
+ ],
+ "skills/chiron-constellation/scripts/telemetry.py": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/chiron-constellation/scripts/telemetry.py",
+  "80ad3f5cb819d311dc4ac41501028e1b70d9f031020be9ed54132d02d1fa0ff6"
+ ],
+ "skills/chiron-constellation/scripts/workshop.py": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/chiron-constellation/scripts/workshop.py",
+  "f3d3522403c7e2495cf97a21c6d3aed3c315a5e11807b379670af433e09cefe8"
+ ],
+ "skills/chiron-constellation/scripts/workshop_ada.py": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/chiron-constellation/scripts/workshop_ada.py",
+  "f2a933ede9517d6499b32f5f28548ee7b0959427d8c9ecf71acec4589a9aeaf5"
  ],
  "skills/horus/SKILL.md": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/horus/SKILL.md",
-  "aed9228c2c153f91dd6516a236f65ba15c576da4449b2e64ded41acd4eb33443"
- ],
- "skills/horus/constellation-lock.json": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
-  "skills/horus/constellation-lock.json",
-  "21eaa560421fcbd8b32337ae01d6fb95cdef0fbe6a30c75b17f997c71aa84965"
+  "1efa728be8eaa34eae791cfff2d5fa8a7f8416aa1e7e12ac1f4c82c830a3190c"
  ],
  "skills/horus/pin-lock.json": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/horus/pin-lock.json",
-  "062eee3d98d1d46bd2a026a8666c019318c01396b9cf4590bf7fc7338df3b650"
+  "0c8b0d6502f2384713b0bb167d848181a889c4e0861078b6888aa23616ead03b"
  ],
  "skills/horus/references/agent-execution.md": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/horus/references/agent-execution.md",
-  "fa79c5b29a670dd48ffc24097158b9f15591d579417e7368a11e10d5655c63ee"
+  "3488819c5eb961ade64829848ee4b99684028c4e24c01d6a9884d6c216762c18"
  ],
  "skills/horus/references/genesis-round.md": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/horus/references/genesis-round.md",
-  "7137c7ea45c1a57b54b063b394116e0cb00fd149392d48d91e448ebc5b8e4127"
+  "c4631489423d2ca98ffa24ded973b7372fde484ae5fd61d282aa81eee43cfdd9"
  ],
  "skills/horus/references/legis.md": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/horus/references/legis.md",
-  "29216bc8267ebc88d7b16406a4ca49af28725b2b73a48bbc2eb1723d7122013d"
+  "ec38de317c64584500e21a0a6af5a77ce3a6920aed4887e7a6b8626471cc4cf5"
  ],
- "skills/horus/references/panoptic.md": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
-  "skills/horus/references/panoptic.md",
-  "32e126ddd2f8bce0f134f7938cacf3b2b99d1678abee8f17bd0a7079a3b4fc5f"
+ "skills/horus/references/parallax.md": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/horus/references/parallax.md",
+  "6d7bc8a8e704d086ed181a72ebac06022f73e8357f86e804c540257fbdde9c5d"
  ],
  "skills/horus/references/swarm-delivery.md": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/horus/references/swarm-delivery.md",
-  "51c002b9c9457a01b6261cce63b20af23424fc2ca099e3d0061859a3607eade2"
+  "77ddfb15d495598e3abe53a3b8f541d707477e6f88ffe105356c2cef72af0c7b"
  ],
  "skills/horus/scripts/archimedes.py": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "skills/horus/scripts/archimedes.py",
   "2cbaa4361a8ec5b7ef45353c1a59695d5ff042b6fa4ea9ddfd0cbd2435e77ac3"
  ],
- "skills/horus/scripts/legis_host.py": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
-  "skills/horus/scripts/legis_host.py",
-  "a7c8d17458dae8ee8250c6b375f1cbaa7e4d640fc79dad6c5daafa44996e3507"
+ "skills/horus/scripts/engines.py": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/horus/scripts/engines.py",
+  "40039818820a31f13d34c247bae99714b13a3d2dc49d8eb8ca7528ed5eb3d438"
  ],
- "skills/horus/scripts/panoptic.py": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
-  "skills/horus/scripts/panoptic.py",
-  "5c3df9ede332a80e5b1d3d8ef4f952371cea18765aca0544be4b6660767f47a2"
+ "skills/horus/scripts/false_battery.py": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/horus/scripts/false_battery.py",
+  "1f5acdbc17708eee8b291fffdbbdbaf8c52198d3deb240770253c3ea5a75b9ca"
+ ],
+ "skills/horus/scripts/legis_host.py": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/horus/scripts/legis_host.py",
+  "5f76b49054a24962b8d0955706825bd16f2370c5759969f32a21ed3b453ad35e"
+ ],
+ "skills/horus/scripts/parallax.py": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/horus/scripts/parallax.py",
+  "d8fe8abfec5ff7ff7781c3f64a15a80677dd2d308bcd9b294d44ffcc26115c4f"
+ ],
+ "skills/horus/scripts/receipts.py": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/horus/scripts/receipts.py",
+  "3005950fa4dff058ebec930bd46c336d342c4d0b6499089216f60f1d889802e3"
+ ],
+ "skills/horus/scripts/scheduler.py": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/horus/scripts/scheduler.py",
+  "c178578ddbc44c9b46a32539ce48aa14ef10cbdd9079b7b5eec89b1e6b79de7b"
+ ],
+ "skills/horus/scripts/two_testgens.py": [
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+  "skills/horus/scripts/two_testgens.py",
+  "fde4e7492b380ad9d3ddab0b19eccb8f488ba262845e2d34bd48085a3db335f1"
  ],
  "tests/test_doctrine.py": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "tests/test_doctrine.py",
   "872c5935e699b2ef5d75e2de24b5e21e59f5c5206d02c63cbc57826036568394"
  ],
  "tests/test_legis_binding.py": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "tests/test_legis_binding.py",
-  "60db7f3683ae74992e0f4fa1cd6d6cbc86274ae65915b08cfafdde6b9605065e"
+  "b6bde661aa4f6c275447fe111d9d54246abb76c5539ab0341bafde6d0ae34625"
  ],
  "tests/test_loop.py": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "tests/test_loop.py",
-  "e7f5b966ffff989404035bb895bba632c0699e50a8462aa3340c2384841ddb09"
+  "4f07e31b78cde9ca978023324c49a1bce32a1faa82f741e706af7d041b71d18f"
  ],
  "tests/test_observation.py": [
   "parallax",
@@ -835,14 +1201,14 @@
  ],
  "tests/test_parallax.py": [
   "lovelace",
-  "1196d82a4ea38eb61076860b92c596cc71c6a500",
+  "d4969169c5fc6113706b7add98289396d0b42083",
   "tests/test_parallax.py",
   "bbf659657451de59493c4a665d1e7cc9e293e5a40c11b46ffe64a58ced6b846c"
  ],
  "tests/test_transport.py": [
-  "chiron-constellation",
-  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "constellation",
+  "e9d006480076f047041a70ade1f8e1775b9cb7ff",
   "tests/test_transport.py",
-  "dbee7f7db1348251798bf8ffac7fb49aa0372f7099367f3f0cf40b46670e2f38"
+  "d0df643f3ab8da222f3075d81cb83462f722953a172753c7a16614ad396391b8"
  ]
 }
