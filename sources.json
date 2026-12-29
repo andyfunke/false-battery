@@ -533,6 +533,102 @@
   "skills/trismegistus/supergit.json",
   "5b2e3b8f5475be08f383a00a5c4d66accadf80287f4ee62561b145346c8cc1fd"
  ],
+ "shipped/skills/horus/SKILL.md": [
+  "horus",
+  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "skills/horus/SKILL.md",
+  "f72b2aeb94a747a28c490adf1b210bf721c302a5d401a5bc93650e8eb17741fa"
+ ],
+ "shipped/skills/horus/constellation-lock.json": [
+  "chiron-constellation",
+  "61baebc82bf738ee0a5960885b77a1b5ff94f277",
+  "skills/horus/constellation-lock.json",
+  "21eaa560421fcbd8b32337ae01d6fb95cdef0fbe6a30c75b17f997c71aa84965"
+ ],
+ "shipped/skills/horus/pin-lock.json": [
+  "horus",
+  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "skills/horus/pin-lock.json",
+  "0c8b0d6502f2384713b0bb167d848181a889c4e0861078b6888aa23616ead03b"
+ ],
+ "shipped/skills/horus/references/agent-execution.md": [
+  "horus",
+  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "skills/horus/references/agent-execution.md",
+  "3488819c5eb961ade64829848ee4b99684028c4e24c01d6a9884d6c216762c18"
+ ],
+ "shipped/skills/horus/references/genesis-round.md": [
+  "horus",
+  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "skills/horus/references/genesis-round.md",
+  "c4631489423d2ca98ffa24ded973b7372fde484ae5fd61d282aa81eee43cfdd9"
+ ],
+ "shipped/skills/horus/references/legis.md": [
+  "horus",
+  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "skills/horus/references/legis.md",
+  "98a68479961be64166e2a09b484c2b26726869436a7829ba7275878b92d39bf3"
+ ],
+ "shipped/skills/horus/references/swarm-delivery.md": [
+  "horus",
+  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "skills/horus/references/swarm-delivery.md",
+  "77ddfb15d495598e3abe53a3b8f541d707477e6f88ffe105356c2cef72af0c7b"
+ ],
+ "shipped/skills/horus/scripts/archimedes.py": [
+  "horus",
+  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "skills/horus/scripts/archimedes.py",
+  "2cbaa4361a8ec5b7ef45353c1a59695d5ff042b6fa4ea9ddfd0cbd2435e77ac3"
+ ],
+ "shipped/skills/horus/scripts/engines.py": [
+  "horus",
+  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "skills/horus/scripts/engines.py",
+  "40039818820a31f13d34c247bae99714b13a3d2dc49d8eb8ca7528ed5eb3d438"
+ ],
+ "shipped/skills/horus/scripts/false_battery.py": [
+  "horus",
+  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "skills/horus/scripts/false_battery.py",
+  "ea0064d3bb0160bd5e53efcdfbde2d394b80b37872a77111af9a1e4f560a7236"
+ ],
+ "shipped/skills/horus/scripts/legis_host.py": [
+  "horus",
+  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "skills/horus/scripts/legis_host.py",
+  "3dce2d052552b69921d9f9cdbd6f12ed84da5bd63ee0dabdf6bf1e36d8f788b1"
+ ],
+ "shipped/skills/horus/scripts/parallax.py": [
+  "horus",
+  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "skills/horus/scripts/parallax.py",
+  "d8fe8abfec5ff7ff7781c3f64a15a80677dd2d308bcd9b294d44ffcc26115c4f"
+ ],
+ "shipped/skills/horus/scripts/receipts.py": [
+  "horus",
+  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "skills/horus/scripts/receipts.py",
+  "3005950fa4dff058ebec930bd46c336d342c4d0b6499089216f60f1d889802e3"
+ ],
+ "shipped/skills/horus/scripts/scheduler.py": [
+  "horus",
+  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "skills/horus/scripts/scheduler.py",
+  "c178578ddbc44c9b46a32539ce48aa14ef10cbdd9079b7b5eec89b1e6b79de7b"
+ ],
+ "shipped/skills/horus/scripts/two_testgens.py": [
+  "horus",
+  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "skills/horus/scripts/two_testgens.py",
+  "fde4e7492b380ad9d3ddab0b19eccb8f488ba262845e2d34bd48085a3db335f1"
+ ],
+ "shipped/test_parallax_host.py": [
+  "horus",
+  "80813ea3f6705197e3c248b7c2582172a204e83d",
+  "test_panoptic_host.py",
+  "f1c7800381be99629703c88771f77e405a704917fa55f73a45da377d9efebbd4"
+ ],
  "skills/chiron-constellation/SKILL.md": [
   "chiron-constellation",
   "61baebc82bf738ee0a5960885b77a1b5ff94f277",
@@ -713,12 +809,6 @@
   "skills/horus/scripts/panoptic.py",
   "5c3df9ede332a80e5b1d3d8ef4f952371cea18765aca0544be4b6660767f47a2"
  ],
- "test_panoptic_host.py": [
-  "horus",
-  "44a1a07c7c6c7803c7aec8e90b8419bd6f304caf",
-  "test_panoptic_host.py",
-  "3edc98e9b4e144d1508d92ffa9fa5dbff31d03a625a02f73817a0a9a852629bc"
- ],
  "tests/test_doctrine.py": [
   "chiron-constellation",
   "61baebc82bf738ee0a5960885b77a1b5ff94f277",
@@ -736,6 +826,12 @@
   "61baebc82bf738ee0a5960885b77a1b5ff94f277",
   "tests/test_loop.py",
   "e7f5b966ffff989404035bb895bba632c0699e50a8462aa3340c2384841ddb09"
+ ],
+ "tests/test_observation.py": [
+  "parallax",
+  "3639e7bc667793527620b284a52fbce7c752c90f",
+  "test_observation.py",
+  "018e08fb1bd6e0992dfa246fc4dee284ae4a8c4bd6c6972da5d252d329259dda"
  ],
  "tests/test_parallax.py": [
   "lovelace",

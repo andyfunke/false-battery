@@ -15,12 +15,12 @@ The second command reuses the verified snapshot. A fresh checkout starts a separ
 
 ## Scope and ownership
 
-The [inventory](inventory.json) pins Horus, Lovelace and Chiron; Horus supplies Panoptic's code. Chiron supplies the remaining dependency revisions. The Panoptic checks and proof live in this repository ([test_panoptic.py](test_panoptic.py), [PROOF.md](PROOF.md)) and are covered by the frozen manifest. The runner verifies 125 source files before and after execution. To change scope, review the charter, oracle, source hashes, inventory and frozen manifest together. A local hash checks consistency within a trusted checkout. It cannot authenticate a replaced checkout.
+The [inventory](inventory.json) pins Horus, Lovelace and Chiron; Chiron supplies the remaining dependency revisions. The observation checks run against the Parallax code that ships with Horus, pinned by hash in the inventory and loaded from the pinned Horus revision. The runner verifies 141 source files before and after execution. To change scope, review the charter, oracle, source hashes, inventory and frozen manifest together. A local hash checks consistency within a trusted checkout. It cannot authenticate a replaced checkout.
 
 | Owner | Executions | Duty |
 |---|---:|---|
-| Panoptic checks | 7 | Evaluate 64 controller assignments and 256 transitions. Exercise causal completion and conflict handling. |
-| Horus | 7 | Check dispatch, acknowledgments, vetoes, invalidation, staleness and receipt fields. |
+| Parallax observation | 7 + 2 | Evaluate 64 controller assignments and 256 transitions. Exercise causal completion and conflict handling. |
+| Horus | 7 + 1 | Check dispatch, acknowledgments, vetoes, invalidation, staleness and receipt fields. |
 | Lovelace | 10 | Check Parallax, including 243 evidence combinations, regret and trajectory boundaries. |
 | Chiron | 19 | Verify installation, doctrine, convergence and transport through delivery with fixture actors. |
 | Battery | 4 | Challenge hidden reads, finite propagation, evidence recovery and cross-component substitutions. |
@@ -29,7 +29,7 @@ Three oracle tests run first. A HOLD or FAIL **inside a scenario** can be the co
 
 ## Triple Hecate expansion and reduction
 
-Start with the [original fifteen falsifiers](PROOF.md#L64-L78). Expand each into the named witnesses needed to decide it. F08 needs three observations covering duplicate send, unfinished return and a missing acknowledgment through the host. F09 requires challenging an omitted environmental dependency. F13 needs an explicit finite stop bound.
+Start with the [original fifteen falsifiers](https://github.com/andyfunke/parallax/blob/3639e7bc667793527620b284a52fbce7c752c90f/PROOF.md#L64-L78). Expand each into the named witnesses needed to decide it. F08 needs three observations covering duplicate send, unfinished return and a missing acknowledgment through the host. F09 requires challenging an omitted environmental dependency. F13 needs an explicit finite stop bound.
 
 | IDs | Shared experiment |
 |---|---|
@@ -42,7 +42,7 @@ Start with the [original fifteen falsifiers](PROOF.md#L64-L78). Expand each into
 | F12 | Inject a wrong revision or node |
 | F13 | Toggle chains of depths 1, 2, 7, 32 and 96 and require exactly one visit per affected gate |
 
-**Preservation proof.** Cost is named method executions for this mapping. There are 17 required (ID, method) pairs. A candidate run covers exactly the pairs naming its method. The pinned Archimedes minimum-suite search selects eight methods. Each owns at least one pair no other method covers. Removing any one loses a mandatory witness. The aliases in the report preserve every association. These eight runs are already included in the 47, so no rerun is needed. This minimum concerns the frozen mapping only.
+**Preservation proof.** Cost is named method executions for this mapping. There are 20 required (ID, method) pairs. A candidate run covers exactly the pairs naming its method. The pinned Archimedes minimum-suite search selects ten methods. Each owns at least one pair no other method covers. Removing any one loses a mandatory witness. The aliases in the report preserve every association. These ten runs are already included in the 50, so no rerun is needed. This minimum concerns the frozen mapping only.
 
 ## Megistus reconstruction
 
@@ -60,6 +60,6 @@ A bijection on required test IDs rejects missing and duplicated work. Distinct t
 
 ## Mandatory Horus release adapter
 
-Horus pins a copy of `release.py`. Each delivery attempt runs the frozen 47 checks in a fresh temporary directory and verifies the report against the exact inventory and independent receipt judge. The fixture revision predates this gate so fixture delivery cannot recursively launch another battery. Horus separately reconstructs the live candidate and all retained TestGen obligations before and after the run.
+Horus pins a copy of `release.py`. Each delivery attempt runs the frozen 50 checks in a fresh temporary directory and verifies the report against the exact inventory and independent receipt judge. The fixture revision predates this gate so fixture delivery cannot recursively launch another battery. Horus separately reconstructs the live candidate and all retained TestGen obligations before and after the run.
 
 Set `FALSE_BATTERY_HOME` to an absolute path to this checkout after running `python3 battery.py` once for offline releases. A configured but invalid directory blocks release. Without it, the adapter fetches the pinned runner and its sources. Prior reports are ignored. The host must protect the checkout, reference store, session and final delivery from concurrent edits. The receipt covers declared inputs only.
