@@ -7,19 +7,25 @@ from judge import reconcile, digest, eligible
 out=Path(sys.argv[1])
 base=Path(__file__).resolve().parent/'snapshot'
 patrons=base/'package/references/patrons'
-sys.path[:0]=[str(base),str(base/'tests'),str(patrons/'horus/scripts'),str(patrons/'lovelace/scripts')]
+sys.path[:0]=[str(base),str(base/'shipped'),str(base/'tests'),str(patrons/'lovelace/scripts'),str(patrons/'horus/scripts'),str(patrons/'archimedes/scripts')]
 os.environ['CHIRON_PACKAGE']=str(base/'package')
 sys.argv=['worker',str(base/'skills/chiron-constellation')]
-import test_loop, test_transport as transport, archimedes, panoptic, parallax
+import importlib.util
+import test_loop, test_transport as transport, archimedes, parallax
 from dispatch import verify
 
 inventory=json.loads(Path('inventory.json').read_text())
+# The Parallax code that ships with Horus, pinned by hash. The Lovelace copy above is a different revision.
+_ship=base/'shipped/skills/horus/scripts/parallax.py'
+assert hashlib.sha256(_ship.read_bytes()).hexdigest()==inventory['pins']['shipped_parallax_sha256']
+_spec=importlib.util.spec_from_file_location('parallax_shipped',_ship)
+shipped=importlib.util.module_from_spec(_spec); _spec.loader.exec_module(shipped)
 reviews=[]
 class Capture(tempfile.TemporaryDirectory):
     def __exit__(self,*args):
         session=Path(self.name)/'session'
         try:
-            state=json.loads((session/'CanaryBox.json').read_bytes())
+            state=json.loads((session/'run.json').read_bytes())
             for row in state['ledger']:
                 if 'parallax' not in row:
                     continue
@@ -50,7 +56,7 @@ class challenge(unittest.TestCase):
         table=archimedes.decoder(histories,lambda h:h[:2],answer)
         self.assertEqual(len(table),4)
         for revoked,noise in product([False,True],repeat=2):
-            e=panoptic.Epoch('e','v',{'a':(None,'A')})
+            e=shipped.Epoch('e','v',{'a':(None,'A')})
             for action in ('send','start','finish','ack'):
                 kw=dict(passed=True,evidence='observed') if action=='finish' else {}
                 e.observe('e','v','a','A',action,**kw)
@@ -65,7 +71,7 @@ class challenge(unittest.TestCase):
         for depth in (1,2,7,32,96):
             rule='a'
             for _ in range(depth): rule=('not',rule)
-            c=panoptic.Circuit({'y':rule},{'a':False})
+            c=shipped.Circuit({'y':rule},{'a':False})
             for b in (True,False):
                 output,fired=c.update({'a':b})
                 self.assertEqual(fired,tuple(range(depth)))
@@ -86,7 +92,7 @@ class challenge(unittest.TestCase):
         for field in ('source','advice'):
             b[0][field],b[1][field]=b[1][field],b[0][field]
         self.assertFalse(reconcile(b))
-        for name in ('recipient','action','revision','verified','join','hit'):
+        for name in ('recipient','action','revision','verified','join','hit','locator'):
             b=deepcopy(reviews)
             r=next(x for x in b if x['advice']['verdict']=='PASS')
             r['source']['evidence']['receipts'][0][name]=False
@@ -103,16 +109,20 @@ reduction = dict(expanded=len(pairs), selected=sorted(selected),
                  aliases=inventory['falsifiers'])
 rows=[]
 modules=verify(base/'package')
-assert len(modules)==12
+assert len(modules)==16
 for name in ['horus','lovelace']:
     assert modules[name]['commit']==inventory['pins'][name]
 assert Path(parallax.__file__).resolve()==patrons/'lovelace/scripts/parallax.py'
-assert Path(panoptic.__file__).resolve()==patrons/'horus/scripts/panoptic.py'
 runner=unittest.TextTestRunner(resultclass=Results,verbosity=2)
 for key in inventory['required']:
     transport.TemporaryDirectory=Capture if key.endswith('test_parallax_reaches_ada_and_delivery') else tempfile.TemporaryDirectory
+    if key.startswith(('test_observation.','test_tunnel.')):
+        # These modules say `from parallax import ...`; give them the shipped module, then put the Lovelace one back.
+        kept=sys.modules.get('parallax'); sys.modules['parallax']=shipped
     test=challenge(key.split('.')[1]) if key.startswith('challenge.') else unittest.defaultTestLoader.loadTestsFromName(key)
     result=runner.run(test)
+    if key.startswith(('test_observation.','test_tunnel.')):
+        sys.modules['parallax']=kept
     if result.failures: rows.append([key,'FAIL'])
     elif result.errors or result.skipped: rows.append([key,'HOLD'])
     out.write_text(json.dumps(dict(rows=rows,reviews=reviews,modules=len(modules),reduction=reduction)))

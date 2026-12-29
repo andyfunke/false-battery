@@ -1,9 +1,9 @@
 {
   "pins": {
-    "chiron": "61baebc82bf738ee0a5960885b77a1b5ff94f277",
-    "horus": "44a1a07c7c6c7803c7aec8e90b8419bd6f304caf",
-    "lovelace": "1196d82a4ea38eb61076860b92c596cc71c6a500",
-    "panoptic": "f3efd0a8451942bfbf2364a6ca35b9fbdc158d17"
+    "constellation": "e9d006480076f047041a70ade1f8e1775b9cb7ff",
+    "horus": "91991588eee45180c8ee71a963620be2485dae74",
+    "lovelace": "d4969169c5fc6113706b7add98289396d0b42083",
+    "shipped_parallax_sha256": "d8fe8abfec5ff7ff7781c3f64a15a80677dd2d308bcd9b294d44ffcc26115c4f"
   },
   "required": [
     "test_doctrine.Doctrine.test_every_operator_resolves_its_files",
@@ -19,20 +19,20 @@
     "test_loop.Test.test_removal",
     "test_loop.Test.test_interleaving",
     "test_loop.Test.test_preserve",
-    "test_panoptic.Logic.test_controller",
-    "test_panoptic.Logic.test_all_transitions",
-    "test_panoptic.Logic.test_invalid",
-    "test_panoptic.Tunnel.test_overlap",
-    "test_panoptic.Tunnel.test_remote_veto",
-    "test_panoptic.Tunnel.test_missing",
-    "test_panoptic.Tunnel.test_conflicts",
-    "test_panoptic_host.Integration.test_dispatch",
-    "test_panoptic_host.Integration.test_unbound",
-    "test_panoptic_host.Integration.test_ack_missing",
-    "test_panoptic_host.Integration.test_veto",
-    "test_panoptic_host.Integration.test_stale",
-    "test_panoptic_host.Integration.test_invalidated",
-    "test_panoptic_host.Integration.test_receipts",
+    "test_observation.Logic.test_controller",
+    "test_observation.Logic.test_all_transitions",
+    "test_observation.Logic.test_invalid",
+    "test_observation.Tunnel.test_overlap",
+    "test_observation.Tunnel.test_remote_veto",
+    "test_observation.Tunnel.test_missing",
+    "test_observation.Tunnel.test_conflicts",
+    "test_parallax_host.Integration.test_dispatch",
+    "test_parallax_host.Integration.test_unbound",
+    "test_parallax_host.Integration.test_ack_missing",
+    "test_parallax_host.Integration.test_veto",
+    "test_parallax_host.Integration.test_stale",
+    "test_parallax_host.Integration.test_invalidated",
+    "test_parallax_host.Integration.test_receipts",
     "test_parallax.Oracle.test_order_shared_and_no_mutation",
     "test_parallax.Oracle.test_same_win_different_regret",
     "test_parallax.Oracle.test_product",
@@ -52,55 +52,61 @@
     "challenge.watch",
     "challenge.bound",
     "challenge.join",
-    "challenge.mutations"
+    "challenge.mutations",
+    "test_tunnel.Strict.test_unchanged_gate_wakes_no_reader",
+    "test_tunnel.Strict.test_every_refused_event_poisons_and_leaves_events_unchanged",
+    "test_parallax_host.Integration.test_ada_joins_live_wiring_and_runner_receipts"
   ],
   "falsifiers": {
     "F01": [
-      "test_panoptic.Logic.test_controller"
+      "test_observation.Logic.test_controller"
     ],
     "F02": [
-      "test_panoptic.Logic.test_all_transitions"
+      "test_observation.Logic.test_all_transitions"
     ],
     "F03": [
-      "test_panoptic.Logic.test_all_transitions"
+      "test_observation.Logic.test_all_transitions",
+      "test_tunnel.Strict.test_unchanged_gate_wakes_no_reader"
     ],
     "F04": [
-      "test_panoptic.Logic.test_all_transitions"
+      "test_observation.Logic.test_all_transitions"
     ],
     "F05": [
-      "test_panoptic.Logic.test_all_transitions"
+      "test_observation.Logic.test_all_transitions"
     ],
     "F06": [
-      "test_panoptic.Logic.test_all_transitions"
+      "test_observation.Logic.test_all_transitions"
     ],
     "F07": [
-      "test_panoptic.Tunnel.test_missing"
+      "test_observation.Tunnel.test_missing"
     ],
     "F08": [
-      "test_panoptic.Tunnel.test_conflicts",
-      "test_panoptic.Tunnel.test_overlap",
-      "test_panoptic_host.Integration.test_ack_missing"
+      "test_observation.Tunnel.test_conflicts",
+      "test_observation.Tunnel.test_overlap",
+      "test_parallax_host.Integration.test_ack_missing",
+      "test_tunnel.Strict.test_every_refused_event_poisons_and_leaves_events_unchanged"
     ],
     "F09": [
       "challenge.watch"
     ],
     "F10": [
-      "test_panoptic.Tunnel.test_overlap"
+      "test_observation.Tunnel.test_overlap"
     ],
     "F11": [
-      "test_panoptic.Tunnel.test_missing"
+      "test_observation.Tunnel.test_missing"
     ],
     "F12": [
-      "test_panoptic.Tunnel.test_conflicts"
+      "test_observation.Tunnel.test_conflicts",
+      "test_tunnel.Strict.test_every_refused_event_poisons_and_leaves_events_unchanged"
     ],
     "F13": [
       "challenge.bound"
     ],
     "F14": [
-      "test_panoptic.Tunnel.test_overlap"
+      "test_observation.Tunnel.test_overlap"
     ],
     "F15": [
-      "test_panoptic.Logic.test_controller"
+      "test_observation.Logic.test_controller"
     ]
   }
 }

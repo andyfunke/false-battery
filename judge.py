@@ -46,7 +46,7 @@ def reconcile(rows):
             if p['tolerance']!=0 or p['bounds']['small']!=[70,70] or p['bounds']['big'] not in ([40,40],[70,70]):
                 return False
             if e['receipts']!=[dict(node='root',revision='v1',recipient='reader',action='big',
-                                    children=[],hit=True,join=True,verified=True)]:
+                                    children=[],hit=True,join=True,verified=True,locator='read/1')]:
                 return False
             if e['revision']=='old':
                 verdict,flow='HOLD','OBSERVE'
