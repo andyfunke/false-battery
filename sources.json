@@ -1,10 +1,4 @@
 {
- "PROOF.md": [
-  "panoptic",
-  "f3efd0a8451942bfbf2364a6ca35b9fbdc158d17",
-  "PROOF.md",
-  "66d3b9c766270d556419dfa1773916d3cc59a5b38cb8b567ec723c29a84d5f13"
- ],
  "package/references/patrons/ariadne/PROCEDURE.md": [
   "ariadne",
   "6931d30e2ee9bbb0a3a8f1b9b464536b2ce87f4a",
@@ -742,12 +736,6 @@
   "61baebc82bf738ee0a5960885b77a1b5ff94f277",
   "tests/test_loop.py",
   "e7f5b966ffff989404035bb895bba632c0699e50a8462aa3340c2384841ddb09"
- ],
- "tests/test_panoptic.py": [
-  "panoptic",
-  "f3efd0a8451942bfbf2364a6ca35b9fbdc158d17",
-  "test_panoptic.py",
-  "633561f5d1a074b16b2e6fa1fa7b533334ac35e20c2cd755a13f7b05ff6d30cc"
  ],
  "tests/test_parallax.py": [
   "lovelace",

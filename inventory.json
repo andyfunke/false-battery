@@ -2,8 +2,7 @@
   "pins": {
     "chiron": "61baebc82bf738ee0a5960885b77a1b5ff94f277",
     "horus": "44a1a07c7c6c7803c7aec8e90b8419bd6f304caf",
-    "lovelace": "1196d82a4ea38eb61076860b92c596cc71c6a500",
-    "panoptic": "f3efd0a8451942bfbf2364a6ca35b9fbdc158d17"
+    "lovelace": "1196d82a4ea38eb61076860b92c596cc71c6a500"
   },
   "required": [
     "test_doctrine.Doctrine.test_every_operator_resolves_its_files",

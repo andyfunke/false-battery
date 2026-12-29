@@ -15,11 +15,11 @@ The second command reuses the verified snapshot. A fresh checkout starts a separ
 
 ## Scope and ownership
 
-The [inventory](inventory.json) pins Panoptic, Horus, Lovelace and Chiron. Chiron supplies the remaining dependency revisions. The runner verifies 127 source files before and after execution. To change scope, review the charter, oracle, source hashes, inventory and frozen manifest together. A local hash checks consistency within a trusted checkout. It cannot authenticate a replaced checkout.
+The [inventory](inventory.json) pins Horus, Lovelace and Chiron; Horus supplies Panoptic's code. Chiron supplies the remaining dependency revisions. The Panoptic checks and proof live in this repository ([test_panoptic.py](test_panoptic.py), [PROOF.md](PROOF.md)) and are covered by the frozen manifest. The runner verifies 125 source files before and after execution. To change scope, review the charter, oracle, source hashes, inventory and frozen manifest together. A local hash checks consistency within a trusted checkout. It cannot authenticate a replaced checkout.
 
 | Owner | Executions | Duty |
 |---|---:|---|
-| Panoptic | 7 | Evaluate 64 controller assignments and 256 transitions. Exercise causal completion and conflict handling. |
+| Panoptic checks | 7 | Evaluate 64 controller assignments and 256 transitions. Exercise causal completion and conflict handling. |
 | Horus | 7 | Check dispatch, acknowledgments, vetoes, invalidation, staleness and receipt fields. |
 | Lovelace | 10 | Check Parallax, including 243 evidence combinations, regret and trajectory boundaries. |
 | Chiron | 19 | Verify installation, doctrine, convergence and transport through delivery with fixture actors. |
@@ -29,7 +29,7 @@ Three oracle tests run first. A HOLD or FAIL **inside a scenario** can be the co
 
 ## Triple Hecate expansion and reduction
 
-Start with the [original fifteen falsifiers](https://github.com/andyfunke/panoptic/blob/f3efd0a8451942bfbf2364a6ca35b9fbdc158d17/PROOF.md#L64-L78). Expand each into the named witnesses needed to decide it. F08 needs three observations covering duplicate send, unfinished return and a missing acknowledgment through the host. F09 requires challenging an omitted environmental dependency. F13 needs an explicit finite stop bound.
+Start with the [original fifteen falsifiers](PROOF.md#L64-L78). Expand each into the named witnesses needed to decide it. F08 needs three observations covering duplicate send, unfinished return and a missing acknowledgment through the host. F09 requires challenging an omitted environmental dependency. F13 needs an explicit finite stop bound.
 
 | IDs | Shared experiment |
 |---|---|
